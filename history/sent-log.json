@@ -2,6 +2,62 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmi0afbvv95cuxpbvpfnjjxazrqzvn1egf4wephec03bzhdwww0nmhtempkltjpb2diuu1kovjhdf9qsernn3jksmfft3ntafnkogpkautumdz",
+      "title": "💻 Southfield, MI IT Hiring Now: Multiple High-Paying Tech Roles",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVpfNjJXazRqZVN1eGF4WEpheC03bzhDWWw0NmhTempkLTJpb2dIUU1KOVJhdF9QSERNN3JkSmFfT3NTaFNkOGpKaUtUMDZDN3g1VmZOZkROUDJaeG14MUlfS1RNX1lMU3htSzJsT2pMd2V0SGlHQVlVVTRqT0VfcUR4TEU5RkpZLUJNZldJNVdhTUpwTGZlYTdaakRsMWVaOGNTMWQwRXlxdmJ4eVk2LUJPT1JBTFdfTktGaFlZS21sVHpTcndYbmNkM21UWUlo?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · NewsBreak: Local News & Alerts",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmikafbvv95cuxoefp3x25wr29dutzutvviek1vwnnnylhfsgltu3hsmw5rmkv5mtbfzlpjd2pyzkx1bk5kt05fq1n6blfhrfjnturmbm5pruj",
+      "title": "Unlock Top Opportunities for Educational Funding",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFp3X25WR29DUTZUTVViek1VWnNnYlhFSGlTU3hSMW5RMkV5MTBFZlpJd2pYZkx1bk5kT05FQ1N6blFHRFJnTURmbm5PRUJXdkVHeHBuZzVkVFRFVy1VOXV6c19NNEt1MTkwSzBwcWdJeC1KQkR3M1JlMFZPUGJhaVhlUlpqWjRPNG9jd183cm7SAZYBQVVfeXFMTTVOV05HTUw3SkpkRnJhYTd4cTQxa1hLREpFSDdRRUJUSjJLS2tJVHhtdFp0ZktJWkh1LWdMaEd5Ny00Nk01eXB6NTdzdE1XVnlSTDdDX21Oc1IyUEFodUFuYU1lMGxNUllxSVp3Qms4eW9Xck5fZzI3WTlNcExOQ3B1dVpJR3B6OC10M2xUb3lCVGM1MVd3?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · fundsforNGOs",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "github:hugohe3/ppt-master",
+      "title": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2611-34232",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://huggingface.co/papers/2611.34232",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2611-31619",
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "url": "https://huggingface.co/papers/2611.31619",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "Hacker News:pequalnp-com-pnp",
+      "title": "Does P = NP? An AI agent fleet is attacking it, live",
+      "url": "https://pequalnp.com/pnp",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmigafbvv95cuxptjlvm0tezk1ym2fwvw5nynnmykdtywltellhsmrqvwffb2fnuwfxtwlyelrbbxjywtrseudyzehizdr6ntd6mfhsbdzldlk",
+      "title": "GOP lawmaker ‘optimistic’ about passing AI bill before next Congress",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTjlVM0tEZk1yM2FwVW5nYnNMYkdTYWlTellHSmRqVWFfb2FnUWFxTWlYelRBbXJyWTRSeUdYZEhiZDR6NTd6MFhsbDZLdlkxbGlyel84MkhaVlI5VjZSTE1ZeDhpNzV0RVNsMmtWVWVzbGpLLXhLNDVVOU54ZDBBNNIBhgFBVV95cUxOWUFXdjROMk5pX0lrZVBsM2h1LVZ1bWRrNnkyNExSclktb2pQaU42TlU1aFFqbFNtcXE4QnFLSWZjMHB3YU9jQ0FyVVc1M0RsUWN6M2lxS21Qekl4elppNktoSGlleVk2a2liXzRIM211RG5fc19DMmRnQ3g4c1JvMVpTU1I4QQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · The Hill",
+      "sentAt": "2026-11-29"
+    },
+    {
       "key": "hf:huggingface-co-papers-2611-32238",
       "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
       "url": "https://huggingface.co/papers/2611.32238",
@@ -3944,62 +4000,6 @@
       "section": "legislation",
       "source": "AI Policy · iapp.org",
       "sentAt": "2026-09-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte9hzedwoweyx2tpxy16nxvgcc11bmfuctiyz18tbkvbcvq1ofpbuupct2tnehpsukvwu2zfbldhmugzaxzsvmo3m3fitti3sk8",
-      "title": "King’s Commonwealth Fellowship Programme Undergraduate Fellowships 2027: Fully Funded Undergraduate Study for Students from Commonwealth Small Island Developing States",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hZEdWOWEyX2tpXy16NXVGcC11bmFUcTIyZ18tbkVBcVQ1OFpBUUpCT2tneHpsUkVWU2ZFbldhMUgzaXZsVmo3M3FITTI3Sk8zY1RFWVBhdHVqRExvOHV5Zy1nREE0bDNCLTBkODNCQ3YzTTdkUEE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Global South Opportunities",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmibefvx3lxtfayq0p3muvqauducg5gbjjpewfwnu5hdmf4tzltunu0effcwffnu19hn1hmdgp2nda2n0dacwjbmlzic3bdmmhhyncymgxvulh",
-      "title": "Apply now for engaged scholarship grants",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyQ0p3MUVQaUdUcG5GbjJPeWFWNU5HdmF4TzltUnU0eFFCWFFnU19hN1hMdGp2NDA2N0dacWJBMlZIc3BDMmhHYncyMGxVUlhnSkdJbmJGYS1KYjRNdEtNZUoyY0pxbjVrSzU3Ng?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Virginia Tech News",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmitwfbvv95cuxotelat0nzlwtfnwjpc1j6ngp3czv0effob180bupovfzfwg5mvlnqd3p0em50zuy2btrrumvuc3f1etf5nwi1mkfidmlhaze",
-      "title": "Submit Applications open for Startclim Research Program (Austria)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTElaT0NzLWtfNWJPc1J6NGp3czV0eFFob180bUpOVFZfWG5MVlNqd3p0em50ZUY2bTRrUmVUc3F1eTF5NWI1MkFidmlHazEwdEcwTnl4Tjg2MXFvbEZiZWZ2U1M0Xzl1X2NXNF96RHZJXzF3Rm44UHotZE5hLW5seGZlSEZ6SnJxejdNY1JHWkVWWmhybmotcjVHTWZfT1JacVZTbDV5eVhKcG1Vc1BEb3dTZEdRcXfSAbcBQVVfeXFMTkxJWk9Dcy1rXzViT3NSejRqd3M1dHhRaG9fNG1KTlRWX1huTFZTand6dHpudGVGNm00a1JlVHNxdXkxeTViNTJBYnZpR2sxMHRHME55eE44NjFxb2xGYmVmdlNTNF85dV9jVzRfekR2SV8xd0ZuOFB6LWROYS1ubHhmZUhGekpycXo3TWNSR1pFVlpocm5qLXI1R01mX09SWnFWU2w1eXlYSnBtVXNQRG93U2RHUXF3?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · fundsforngos.org",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmixgfbvv95cuxpb1votvb5ogm3u2ztaw5hvhfpm1zbmhvonm9hwmznm2nzsettylpiz0hxoxjywmyzdlvnznl6ugtzwnjfnthfuldhmlfwmy1",
-      "title": "UAE launches AI-powered scholarship platform, cutting application time to just five minutes",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1VoTVB5OGM3U2ZTaW5hVHFPM1ZBMHVoNm9HWmZNM2NzSEtTYlpiZ0hxOXJyWmYzdlVNZnl6UGtzWnJFNThFUldhMlFWMy1UbC1tRmhJRHdYelN3LVRncXN2cHhqRE9GZGZYZTQ5cHBIWGNHNjlBNkRLdXdJZDZ4ZzNSWTZDSnhfR0JQbWFYcG9kOFhTTzNuWWxtSXpqZ1dQOGI0dFdMTE9uTS1TZlFYODdLZDdQM3hOMmJCQ2l0WHM3WF9QcFHSAdYBQVVfeXFMUE42c3ZaeDJ1c09xNzVIbEJwX0hPOHNHZkpjWF9iLWVHOEMwTjdneUJuZ0piM2hYaWJHTDFlMF9pbVlCekpoVmhmVHlVV1dFS1ZUR2std1c5Q2dLazVvLWU3WmlFbnlHQmJ4UlllMlNPbGQwZGlQLWJjeEZzOUZQOFNLSDFNYUgtYjhFd2ttOUNOUlQ5X0cwc2NxSGdWS2JfMXhfLU41bEdrYlBQa3BzX0VjaWtFWG9TSWJfYlAzbU1GdnNrbjg5V0g5X2ZTbElKT1dxRG9qZw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Gulf News",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "github:vectorize-io/hindsight",
-      "title": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-ringg",
-      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
-      "url": "https://openai.com/index/ringg",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-24"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-airbnb-gpt-6-astra",
-      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
-      "url": "https://openai.com/index/airbnb-gpt-6-astra",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-24"
     }
   ]
 }
