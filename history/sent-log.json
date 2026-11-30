@@ -2,6 +2,46 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmiwwfbvv95cuxpslb6owg2blpwamjyd0zrrhznvermelbkcvrzzzkyovpft1u5y3h6nwllenfqnjm1og10cupmrnhywc1ptzlfcwvqslvpvf9",
+      "title": "UC Berkeley Haas launches AI certificate to prepare first generation of AI business leaders",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlB6OWg2blpWamJYd0ZrRHZnVERmelBKcVRzZzkyOVpFT1U5Y3h6NWlLenFQNjM1OG10cUpmRnhYWC1pTzlfcWVqSlVPVF9vUmlyRHFFS2FWWHJ6WjZoSGxyY3hvUlpPZ2cwX1JERXN6amN4ck9menRDSzh4VnNCX0RZdXlLd1ZJMTBvMnQ1aXJmcWRJRnBPT09rTGNOdEc3MmZQLWhIekhRekx0RE5Ga2dDckpVYlhsRE0tcXRhdlM4U00?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · UC Berkeley Haas News",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2611-35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "url": "https://huggingface.co/papers/2611.35081",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2611-24578",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "key": "Hacker News:ncase-me-alexnot-paper-alexnot2026-pdf",
+      "title": "AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmisgfbvv95cuxqnzjwvwl2n04zq0czu0lscwltnwpszfflwc02cxvodlewefzlcjrssgfuy0rgwhpgtfrsby1vwlrmckdiwdg1nhzhqznmew9",
+      "title": "Tufts Democrats, students across Massachusetts lobby for AI regulation",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzJWVWl2N04zQ0czU0lScWlTNWpSZFFlWC02cXVOdlEweFZlcjRSSGFuY0RGWHpGTFRSby1vWlRmckdiWDg1NHZhQzNmeW9ZeUE3OGVPeURvZXl6enZpSUxWT3NYeGFEZzNxS1RINUNNNUxVZGRNNnM3cERvb01fRjZsNmlpSVVaOGdpNnFNZmF1QWxxeGFCanMwODE3RU9BNXpad0tpVVNIenVjbGhQTGV3?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · The Tufts Daily",
+      "sentAt": "2026-11-30"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmi0afbvv95cuxpbvpfnjjxazrqzvn1egf4wephec03bzhdwww0nmhtempkltjpb2diuu1kovjhdf9qsernn3jksmfft3ntafnkogpkautumdz",
       "title": "💻 Southfield, MI IT Hiring Now: Multiple High-Paying Tech Roles",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVpfNjJXazRqZVN1eGF4WEpheC03bzhDWWw0NmhTempkLTJpb2dIUU1KOVJhdF9QSERNN3JkSmFfT3NTaFNkOGpKaUtUMDZDN3g1VmZOZkROUDJaeG14MUlfS1RNX1lMU3htSzJsT2pMd2V0SGlHQVlVVTRqT0VfcUR4TEU5RkpZLUJNZldJNVdhTUpwTGZlYTdaakRsMWVaOGNTMWQwRXlxdmJ4eVk2LUJPT1JBTFdfTktGaFlZS21sVHpTcndYbmNkM21UWUlo?oc=5",
@@ -3959,46 +3999,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5057647008",
       "section": "opportunities",
       "source": "Opportunity · Anthropic",
-      "sentAt": "2026-09-25"
-    },
-    {
-      "key": "github:mattpocock/skills",
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-09-25"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-project-swap",
-      "title": "Project Swap: What happens when agents trade for us?",
-      "url": "https://www.anthropic.com/research/project-swap",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-09-25"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-priorities-principles-third-party-assessments",
-      "title": "Priorities and principles for effective third party assessments",
-      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-25"
-    },
-    {
-      "key": "Hacker News:github-com-bertaye-agentic-cuda-optimizer",
-      "title": "GitHub - bertaye/agentic-cuda-optimizer: A langgraph based workflow with a C++ CUDA suite to optimize CUDA kernels",
-      "url": "https://github.com/bertaye/agentic-cuda-optimizer",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-09-25"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmif0fvx3lxte5wvfzydjg0czfotzzxbhmyng1la1piq2vfvnltvjfvc2v1ulbfywxgedfyvhfkvm0yd0jdsw1kdlotcur4txzpv1nxevk0ae5",
-      "title": "Italy's AI framework: Operationalizing the EU AI Act",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wVFZYdjg0czFOTzZxbHMyNG1la1pIQ2VFVnlTVjFvc2V1UlBFYWxGeDFYVHFKVm0yd0JDSW1KdlotcUR4TXZPV1NXeVk0aE5aNnJmTzlXTVRxY21OQ3k4amJFT0NodTRNQW9rWlpqVzlzTzZmaXczWUR1bWVzRGs?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · iapp.org",
       "sentAt": "2026-09-25"
     }
   ]
