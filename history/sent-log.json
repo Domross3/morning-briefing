@@ -2,6 +2,62 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbminwfbvv95cuxqdme5qjfvcxmwsm5wbvn6ahfhuy0xchdmbuz1c29vogjclvcywi1ovnptawvpzezaadvonnjrbnldqtctmwo3b3zjm1bqwwt",
+      "title": "CEOs and career coaches say these are the white-collar jobs that are still hiring in 2026",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmE5QjFVcXMwSm5wbVN6aHFHUy0xcHdmbUZ1c29VOGJCLVcyWi1oVnpTaWVPZEZaaDVONnJRbnlDQTctMWo3b3ZjM1BQWWtNMENncDc5c1BQM0J4ek1KTkVJOG5YTm9ZQm0wMVY4R2lfSVpCaWFjZll0Nzl2eDZpemRrNkhfSTRwc0JQVjBuSDF5X1I4QURONlNpVjNzNU0?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Business Insider",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmib0fvx3lxte9bowzltmhvahdcyuxuvxdpng9fdzjynetcovmwy2vsdujsdgixdfi0wnqzy01athlvrjh5qwrzc2fnelrna3dhwmtucmo0dkh",
+      "title": "Tutorial and Lab Forum: Call for Proposals - The Association for the Advancement of Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BOWZlTmhVaHdCYUxuVXdPNG9FdzJYNEtCOVMwY2VsdUJsdGIxdFI0WnQzY01aTHlVRjh5QWRzc2FNelRna3dhWmtucmo0dkh3YjhKV2M1bDJDcnZVOWlmNk5WczlTRVpUd2ZlMThBUQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · The Association for the Advancement of Artificial Intelligence",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "github:Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-02084",
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "url": "https://huggingface.co/papers/2612.02084",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "Hacker News:deepmind-google-models-gemma-cellgemma",
+      "title": "CellGemma",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiswfbvv95cuxorks4tmztsnrbetbnt3prsujibva0r2lvqi1bvwjtvmfkelm1ewczvfyxx1riamnhy3vesgxkng1id1ktu2pyztn4s3dfynb",
+      "title": "What the EU AI Act’s Article 50 means for professional work",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORks4TmZtSnRBeTBnT3prSUJibVA0R2lvQi1BVWJtVmFKelM1eWczVFYxX1RiamNhY3VESGxkNG1Id1ktU2pyZTN4S3dFYnBKcllVNlRZcE1YbmstOWpfelpLN3VNTDFKVTdtTlp0bThXWWhiYUFCcERkM3NnVkx0M0wtaVA0SFdHR3Z0ZWpZakpnQ1VqU2pHdW5tOG5rYW5JUGQwR0FQUjhYWGt6Z3ZxSDU5NA?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Thomson Reuters",
+      "sentAt": "2026-12-02"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmiogjbvv95cuxnsw4wa3hozehkx2lnrjlxnzfpz2pjx013ahvqm1pmzezxzll1bgtxwlvzqw9nvkj4ak5rs0zurdvuvhrsywo2zlbzvfu3wwz",
       "title": "IndiaAI Fellowship 2026-27: UGC extends deadline to December 15, UG students can get Rs 1 lakh and PG students Rs 2 lakh for AI research",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSW4wa3hoZEhKX2lNRjlxNzFPZ2pjX013aHVqM1pMZEZXZll1bGtxWlVZQW9nVkJ4ak5rS0ZURDVuVHRsYWo2ZlBZVFU3WWZCa3BVVVJkekJrcVA4anlYd1NwT3RFUnVyVDQybWFuQU1HQVlncWZKcjR0cGhjZDRWT1o0Q09GSFY3TURrb19LZVhFNHdpQUtyR2ZSYXZCcFRJQzl3VlhVRnhZQjVBX3FRZjFaZGsyZHBVazE5UW0wc05SSE5PMU1UNTQ4bXZKczJKR3d1WXF5Qm9sOEp3YzNVVlZsaFA2dHVtTnZvdDZyTnZYaFlKZUxLLUNBcDZybU5RTHJtdENzLUU3MWxNdzVZMGlIMWRIOFlDd2o2UzFmeGRUUQ?oc=5",
@@ -3943,62 +3999,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTVjVDFLc0FYdnVQMGprNVo1MGQyQ05RcWZmcWx6ZFhXVE5ya0ZTN3UyanRHdXJRVWtpd3RmSTZsbGxSZVMxNFByQjdzOGZwUFNYUTU3UHFxWmlqWjlEdVgxZ3BOb3lVZ2huM28xRXN6U2tQNXRqMUJDcXJOY2s2MU9KY2Q0SkdZb2tXd1pIRnJmVlZ5bUxWNzlqS2NROUN2czBNbkw0S2VObnJGZnI4OTN0aDU4WlZOYnRtSWpKa1NNdGNDSzNuc2JzVEpWa0hVdmJTUDV5NXJ2dXY2?oc=5",
       "section": "opportunities",
       "source": "Opportunity · FinancialContent",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmikafbvv95cuxqzdboy3ytmu4yrxnywi1uofe2axhuyzvqskfiqkrhd1djannxd0xoafd0tzu3cuqwbtj1ae4yuenqmfzlmzrvmvzztwu2ntl",
-      "title": "My First Three Weeks as a WAVY Fall 2026 Intern",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDBOY3YtMU4yRXNyWi1uOFE2aXhUYzVqSkFIQkRhd1djanNxd0xoaFd0TzU3cUQwbTJ1aE4yUENqMFZlMzRvMVZZTWU2NTloQkdoVVZuRVJIcUVfb1oyLTV1bzlXM3JhVUNPUklYcFZOVktRcFI3elJ3d0tuVGlEZloyOUtTRU1uS2FpM2pHcDXSAZYBQVVfeXFMUDUzRG05c3VsbGpPaG1DejQxNDRFMF9WQVBOMk9pZnlzbUJ5WWM5RzFMWDlSaEZQaUIxeWdyUU40T1FyeVFMSl9ub2owR1NGQWNabkZ1ZFNoaHItMnVMcWY1Q2Z3dXBDdzFicG82QlFwc3k1THhUYkhFaDU3ZGU2MUh2dXFZSjJNXzFCYlljUmNDb2UwaDRn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · WAVY.com",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmizwfbvv95cuxob0cxauvpwgl6vumwvxu1nxzlughmoej2m2vlv2jzmgjjbw9kq2lytxjsz2dsogtzzegyrhnoduw1dni4n2hnyjg4bmn3mjr",
-      "title": "Indiana pays Notre Dame for AI coaching for low-income entrepreneurs",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0cxaUVPWGl6VUMwVXU1NXZlUGhMOEJ2M2VLV2JzMGJjbW9kQ2lyTXJSZ2dsOGtzZEgyRHNodUw1dnI4N2hNYjg4bmN3MjRCMDNZd19MVTBhSUdBbFlGdnJIeHk2dWtZTWVYeTFqOXJ5WkFxclppc2MyeTJXUzhvazlfd05yUG9WU1I0MS1FR0NpbmNDZmlCQ0Z0TEd5Wnd1RmotaDFYeC0tLTYwcjkxUXd1bl9sVmdNNnlqRWVrVVFJQ1ZVcWRqSTVwMFNsT2c?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · South Bend Tribune",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "github:dream-num/univer",
-      "title": "dream-num/univer",
-      "url": "https://github.com/dream-num/univer",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-building-standards-next-phase-ai",
-      "title": "Building standards for the next phase of AI",
-      "url": "https://openai.com/index/building-standards-next-phase-ai",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "hf:huggingface-co-papers-2609-18703",
-      "title": "RayOrch: Programming and Executing Lineage-Controlled Multi-Grain Dataflows for Foundation-Model Data Preparation",
-      "url": "https://huggingface.co/papers/2609.18703",
-      "section": "ai",
-      "source": "HF Daily Papers",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "Hacker News:thecivilian-co-nz-2026-09-27-ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity",
-      "title": "AI companies in fierce arms race to demonstrate their model is the most existentially threatening to humanity",
-      "url": "https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmi2gfbvv95cuxozxpezm90b2lnm3b6zdnjytfydtrntg5iq0lhxy1myvriuhrhcndywe9qsdjfyjiybjf1etywouv6wtdmazaxa21wdjvfuev",
-      "title": "Deployment of AI Recruitment Tools in the EU: Employer Obligations Under GDPR and EU AI Act",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZXpEZm90b2lNM3B6ZDNJYTFydTRnTG5IQ0lHXy1mYVRiUHRhcndYWE9QSDJFYjIybjF1eTYwOUV6WTdMazAxa21WdjVfUEVlcVdqcVE1SGhuV2hBWWN2QTVwZDk4eDVhb3NxeUIwNGdGaThQNUFZTzJ3M2V5VzRUa0tsRG1qQzJjRkhDTHJ0VG10MXNBQV9NU0JsSElzUVFaT3ZRU0NrNTk4YkI4YVZUTERNWmtFMXlwYkNHdkxWeDU4QVVZNDg2OUdJcjg0TU5KdHM4QmxZdGlVZw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · Ogletree",
       "sentAt": "2026-09-28"
     }
   ]
