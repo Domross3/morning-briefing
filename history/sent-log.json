@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmi1wfbvv95cuxqsehmaxotyvz6aufncvh3zhrrre41bk0xrti4b1pnwlg3m3jzswm4y01qwevrcnbobjb2wwzwugpmenrnoxvmajzuvv80mnv",
+      "title": "India AI Fellowship 2026-27: UGC Extends Deadline; Check Eligibility and Benefits",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEhMaXotYVZ6aUFNcVh3ZHRrRE41bk0xRTI4b1pNWlg3M3JZSWM4Y01qWEVRcnBobjB2WWZWUGpMenRnOXVMajZuVV80MnVxZEZXQTN4UzVNeXU3XzZuN2s5UWpyOGNyTG03TnNQVFlpRGNTRy00dmVBZU5hWFNydXZzVE5BNWxKckVoSW9ET1NkTUloajF0VjI2WTBwcms4bHlITWpaY3N1bjZ2bzhWbzNyVEdyaHhyUkZCdkIxUU9pYThScUxhREF0QnFWY1BZNEwxYlU0Y9IB3AFBVV95cUxPUXJReVQ5NnNQRVN5aXNLWWJGR0l5QktlZGo0MHBQWWpuUldlNkY3ZkZnRERMUHN0Q0YyRU0xR1JVVDJ3RnptUUtZOWo4T0hHdE45SmE1elFmbGNKVk1aU3RuWW9zUGNRSEliekhiWV9jbTNIZVczMG9xYXdpdHpJZVJVZTM2VTM4aFM3WEpRei1wSVJHUEdjMl9HajVzTWdZMG5TcTNCaHd3QWQ3dUxqZTdLMlluU2hEbnFVVENreHJtY1RPVzZkbUs0QkdIVFhJRDRNWTdOZllKVktp?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Telegraph India",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmi0wfbvv95cuxquknfvwqyvnlcqnu0c1m0t0vvalvjv0hfcxbysmyzlunas1jmtngxn0uzzgvmsdnfvjhyb0fizkzsndjlswuxvvftmnu5der",
+      "title": "Okta CEO Todd McKinnon: AI-Focused Partners Can Become The ‘Forward-Deployed Engineers For The World’",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkNFVWQyVnlCQnU0c1M0T0VValVJV0hfcXBYSmYzLUNaS1JMTngxN0UzZGVMSDNFVjhYb0FIZkZSNDJLSWUxVVFTMnU5dER4WEpoWWFHNzlpbzFJRG5WQVVMRWpVWEc2OVpZNGc3c0NRWlN2YWhfMm03RWtyeDRiUi1sVGlPckRWTkhTVF83a2ZjbDd0S0ZLbE5FekEyTmdwdW9DdmhjVE0tM0poVW84YVQ4eldNeUZVbWFKbm1ZOWh6eTl2bjc2VDRZN1VXRDZoUERF?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · CRN",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-wellbeing-ai-use",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "key": "Hacker News:ruxytrace-com-research-thought-transfer",
+      "title": "Transferring human thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiqwfbvv95cuxnqvmtsznwvwvrugxpdufaqu9sn3ruwehnenrbmxfjmuhpt0lvuvytbkvqvephbkjlthdbmglldlhjme1wodhhvfrwluvaejm",
+      "title": "AI Act ban on nudification apps starts applying",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · European Commission",
+      "sentAt": "2026-12-03"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbminwfbvv95cuxqdme5qjfvcxmwsm5wbvn6ahfhuy0xchdmbuz1c29vogjclvcywi1ovnptawvpzezaadvonnjrbnldqtctmwo3b3zjm1bqwwt",
       "title": "CEOs and career coaches say these are the white-collar jobs that are still hiring in 2026",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmE5QjFVcXMwSm5wbVN6aHFHUy0xcHdmbUZ1c29VOGJCLVcyWi1oVnpTaWVPZEZaaDVONnJRbnlDQTctMWo3b3ZjM1BQWWtNMENncDc5c1BQM0J4ek1KTkVJOG5YTm9ZQm0wMVY4R2lfSVpCaWFjZll0Nzl2eDZpemRrNkhfSTRwc0JQVjBuSDF5X1I4QURONlNpVjNzNU0?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "ai",
       "source": "OpenAI Research",
       "sentAt": "2026-09-29"
-    },
-    {
-      "key": "OpenAI Research:openai-com-form-codex-originals",
-      "title": "Are you a Codex Original?",
-      "url": "https://openai.com/form/codex-originals",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "Hacker News:github-com-posthog-jeeves",
-      "title": "GitHub - PostHog/jeeves: Jeeves – Reasoning improves Jev",
-      "url": "https://github.com/PostHog/jeeves",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte43ytzkyuo3emtex2uxvvhkbhhlcwtmckhtzxvmnmz3yjvjyxvuqkr5nxr2stkxty1fz253a3hhakhvn2itshjfwwfusg83btd",
-      "title": "Apply for the Funded Humanitarian AI Research Fellowship 2026 at NetHope: The fellowship is Part-time, Remote & Internationally Open",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43YTZkYUo3emtEX2UxVVhKbHhlcWtMckhtZXVmNmZ3YjVjYXVUQkR5NXR2STkxTy1FZ253a3hhakhvN2ItSHJfWWFuSG83bTdiZ1NPZFVDbmcxSU5rZlQwd1ltRWFvUmNYZkZaTFMwS0lUVjBWWUE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · globalsouthopportunities.com",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmia0fvx3lxtfbhatvjajlvrwrgve04deh5bvntu1zmnhbxy2g4zhuzykvjovnxynjhqzvxa2vrzwq1zdaxwgutnvpnrmu3t0tubhltuti3cgh",
-      "title": "Apply for the UC Berkeley CHAI Research Fellowship 2026: Fully Funded Opportunity with Visa Sponsorship in the United States",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhaTVjajlvRWRGVE04dEh5bVNTU1ZMNHBXY2g4ZHUzYkVJOVNXYnJHQzVxa2VRZWQ1ZDAxWGUtNVpNRmU3T0tUbHlTUTI3cGhPRUNwcVVraFczR1JIajRVdzhJTGtqZTBQcy1N?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · globalsouthopportunities.com",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiywfbvv95cuxqc25avktmaun2mlrda3f1y3hhvne4bzrtzfnocej6ovlaejnqd2vlaunga3hkbw9cdljpagluc2xlajrmmuvtdghxakphy3r",
-      "title": "Phenom Unveils Agenda for AI Day 2026, Its Annual Technical Showcase Behind Applied AI & Agents for HR",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc25aVktmaUN2MlRDa3F1Y3hHVnE4bzRtZFNocEJ6OVlaejNQd2VLaUNGa3hKbW9CdlJPaGluc2xlajRmMUVTdGhXakpHY3RYc1JwNkdEb2xpS1RuN2ZLYXNIUGFKRGJpSHdMZGNxZ2RBZERyQklPRHNRM0NQWGU0STRpM2EyTjV0MmJLU01BVDF3eVNzTHIxRnlQMU5BZHZVdm9uWkhnc1Q4eTAtS0ZETmJRRm81c3lvTXRhTHdUaDBCZkRjSGJ3UUtiVQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · HRTech Series",
-      "sentAt": "2026-09-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmi3afbvv95cuxnvtvjvdflc0fydnvqmgprnvo1mgqyq05rcwzmcwx6zfhxve5ya0ztn3uyanrhdxjrvwtpd3rmstzsbgxszvmxnfbyqjdzogz",
-      "title": "Second Talent Reports 52% Rise in APAC AI Hiring Demand in Updated Salary Index",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTVjVDFLc0FYdnVQMGprNVo1MGQyQ05RcWZmcWx6ZFhXVE5ya0ZTN3UyanRHdXJRVWtpd3RmSTZsbGxSZVMxNFByQjdzOGZwUFNYUTU3UHFxWmlqWjlEdVgxZ3BOb3lVZ2huM28xRXN6U2tQNXRqMUJDcXJOY2s2MU9KY2Q0SkdZb2tXd1pIRnJmVlZ5bUxWNzlqS2NROUN2czBNbkw0S2VObnJGZnI4OTN0aDU4WlZOYnRtSWpKa1NNdGNDSzNuc2JzVEpWa0hVdmJTUDV5NXJ2dXY2?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · FinancialContent",
-      "sentAt": "2026-09-28"
     }
   ]
 }
