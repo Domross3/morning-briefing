@@ -2,6 +2,70 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmi6gfbvv95cuxqbhzcwnvsa1juzzqyul8yri1jqlzgzwnmmgtpwutfnzniy21snv9judu1y2lwru5sc3k1denmvjq4x1vzmdbyb2x0vwvzddf",
+      "title": "What is IndiaAI Fellowship that offers students up to Rs 2 lakh for AI research?",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHZCWnVsa1JUZzQyUl8yRi1jQlZGZWNMMGtPWUtFNzNIY21SNV9JUDU1Y2lWRU5Sc3k1dENMVjQ4X1VzMDBYb2x0VWVzdDFLVVhPZEJUbVF3V3VCVGl6UW85STAxNmgtdDdTeGVkQUpTdURnQkNhM2UySXFrdkM0UldFVGhQVkNRWHZmNDIxSDhsNklpNzhPUVNZVXM4TldlQ2Rkd0VtdnNLN3BPbUtNZkQ4NDVhMnE5NDlaZjJaZHdqMi1mMXBwRHQ1Vl9sZlVxRDlMOGxCS1hiRWRxYWtWOVlDWG9DVEtjeEHSAe8BQVVfeXFMTml0c3dzSHloZWFRYjdlOU4yRThJZnRENEFOdHJuNGUwWl9QOHdWb0FqUVJyQWJTUDZlZXlXMzQ5U0sxR294MXlqVG1tWThHTzVabWNQOTlXVk5Vd3NoUHZLUWVPVWRSOGNFYWpqMXB0LXJudjgxUjVMM1RYWDZ2LWJZdnRELWZrblFyVlFHQlZBUm9OZlpvZXVvSGl1RGJNQXN0WVVZc3lITkhZYjJTS3h4SVZ5MzIzT3JiR0dGT19TQkZGdlJJTUJYaElCUjZfampUZnA2aTlxdHJ5UWc0b0NXWl9yU1J6U2RzSVVnN0k?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · India Today",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiakfvx3lxte9mb21ruwtpem1gz0dfqvfwqwxjogrqzkyzufljeghctzfvetvwneznrw5ublkxb28yyxd6sjvnmwprugw5rnr4celazddpdlj",
+      "title": "Heron AI Security Research Fellowship 2027: Remote Cybersecurity Fellowship for Experienced Professionals – Apply for Cohort 3",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Mb21RUWtPem1GZ0dFQVFWQWxjOGRqZkYzUFlJeGhCTzFVeTVwNEZnRW5Ublkxb28yYXd6SjVnMWprUGw5RnR4cElaZDdpdlJHS0ZySnpQM0dUMG9ZR2ZNVGF3RnJNRnVJR0E?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiekfvx3lxte1cnnvvnhu1ec1lsnjostjguexps3zqa25rx2tqdxpwngtwc1jvrvfjd3rmei1pvu1tegtvsjfloddjazc4snmzmm9ar3jor3c",
+      "title": "Call for Applications: Better Futures Fellowship 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CNnVVNHU1eC1lSnJoSTJGUExPS3Zqa25rX2tQdXpWNGtwc1JVRVFjd3Rmei1PVU1TeGtVSjFlODdjazc4SnMzMm9aR3JoR3cyVV9kdHhsdllsZHJPS1pPTERkVzhJcVpCUjJSdEVuc3VfNjBwNDRQTnJ3?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Opportunity Desk",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiekfvx3lxte9iqzvzwupmtfk5nhrmzzvos2tzudjjdxpxmzhnulhiwlffujhwsnhlvlv4sfzxqxd6d1jsrkrqovvtr3z3tkfxyxfrdtfpegl",
+      "title": "The rise of specialized jobs in the AI era",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQzVZWUpmTFk5NHRmZzVOS2tZUDJjdXpXMzhnUlhIWlFfUjhWSnhLVlV4SFZXQXd6d1JsRkRqOVVTR3Z3TkFxYXFrdTFPeGlyc0JTTWtsSTBWamotbmlRVkduUFJNNTBFLXZ3NzR0a1QxbGZ3R1dNWmpB?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Herald-Whig",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "github:shareAI-lab/learn-claude-code",
+      "title": "shareAI-lab/learn-claude-code",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-2026-midterms",
+      "title": "Looking back on the 2026 midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "OpenAI Research:openai-com-business-customer-stories-momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "key": "Hacker News:www-timdbg-com-posts-dbgos-actor-model",
+      "title": "An OS with no threads",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-04"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmi1wfbvv95cuxqsehmaxotyvz6aufncvh3zhrrre41bk0xrti4b1pnwlg3m3jzswm4y01qwevrcnbobjb2wwzwugpmenrnoxvmajzuvv80mnv",
       "title": "India AI Fellowship 2026-27: UGC Extends Deadline; Check Eligibility and Benefits",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEhMaXotYVZ6aUFNcVh3ZHRrRE41bk0xRTI4b1pNWlg3M3JZSWM4Y01qWEVRcnBobjB2WWZWUGpMenRnOXVMajZuVV80MnVxZEZXQTN4UzVNeXU3XzZuN2s5UWpyOGNyTG03TnNQVFlpRGNTRy00dmVBZU5hWFNydXZzVE5BNWxKckVoSW9ET1NkTUloajF0VjI2WTBwcms4bHlITWpaY3N1bjZ2bzhWbzNyVEdyaHhyUkZCdkIxUU9pYThScUxhREF0QnFWY1BZNEwxYlU0Y9IB3AFBVV95cUxPUXJReVQ5NnNQRVN5aXNLWWJGR0l5QktlZGo0MHBQWWpuUldlNkY3ZkZnRERMUHN0Q0YyRU0xR1JVVDJ3RnptUUtZOWo4T0hHdE45SmE1elFmbGNKVk1aU3RuWW9zUGNRSEliekhiWV9jbTNIZVczMG9xYXdpdHpJZVJVZTM2VTM4aFM3WEpRei1wSVJHUEdjMl9HajVzTWdZMG5TcTNCaHd3QWQ3dUxqZTdLMlluU2hEbnFVVENreHJtY1RPVzZkbUs0QkdIVFhJRDRNWTdOZllKVktp?oc=5",
@@ -3936,70 +4000,6 @@
       "section": "github",
       "source": "GitHub",
       "sentAt": "2026-09-30"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-your-thoughts-on-ai",
-      "title": "What do you want from AI?",
-      "url": "https://www.anthropic.com/research/your-thoughts-on-ai",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-09-30"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-      "title": "GLM-5.3 and the spread of advanced cyber capabilities",
-      "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-09-30"
-    },
-    {
-      "key": "Hacker News:www-gevernova-com-news-press-releases-nrc-issues-first-us-construction-permit-bwrx-300-small-modular-reactor-tva-clinch-river",
-      "title": "NRC issues first U.S. construction permit for a BWRX-300 small modular reactor at Tennessee Valley Authority’s Clinch River site",
-      "url": "https://www.gevernova.com/news/press-releases/nrc-issues-first-us-construction-permit-bwrx-300-small-modular-reactor-tva-clinch-river",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-09-30"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiyafbvv95cuxox1m3t2hcrje2dflgm1ravdlwemc2wvdpyjfhoflkqmtrb0hyvfgxrzm2n3atce9iqudjshk0rknyqlqtyuvtttdbt2xfww9",
-      "title": "Sample Grant Proposal on “AI Scholarship Navigator for First-Generation Women Students”",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1M3T2hCRjE2dFlGM1RaVDlwemc2WVdpYjFHOFlkQmtRb0hYVFgxRzM2N3AtcE9iQUdJSHk0RkNYQlQtYUVtTTdBT2xFWW9OdWRlMWswbU91aGhiRnpsV2V2SFJBVG9TeEkxcXFyandwUm5xTUthbzF4SDBUTDAwXzZHc0ljV3RWY0o5cWhnSWlNYVBwMGlOQnNiYWZCWUR0cy1lZjRLSGR3VnlfQmk3UWFxN0RJSFBRZnZaYV9lQ1VRSUdQVlhYUA?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · fundsforNGOs",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiwgfbvv95cuxpx1dtodywexjwa1noeervwnldc1loru9msefooudkuxhzd2dpn2fqn1hwb2t2stdwrna0nhp3u2zit1dvcu1youqzblnzenv",
-      "title": "The Airtel Africa Foundation Tech Scholarship 2026/2027 for young Zambian students.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1dTODYweXJwa1NoeERvWnlDc1loRU9MSEFoOUdkUXhzd2dPN2FqN1hWb2t2STdWRnA0NHp3U2ZIT1dVcU1YOUQzblNZenVnbEh4bDhBbXVHaXVIQ2Fnckl2SDJibUVqR1RpS2dhXzV1X3JuSG1UNFcyVmVWdHpuc0gwZ09sbTFOWGMxZ1BhTDAyUTF5WF9PWEh3d1JGaDNod3NMSVFHcndtenI3X3RKSk1WMkJ3NTJZdVhYNUc5V3Yzdw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Opportunities For Africans",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmihafbvv95cuxqr1bncxrlq2ctlvjsn3pyrfaxau41ukzzdefsefdfegtuue1uyuvlbnnablvpml9xs1dswmutb3z4d0tllxfarxnrqnhaouo",
-      "title": "Universal Music Group Names Òscar Celma as Company’s First Senior VP, Applied AI & Machine Learning",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR1BncXRLQ2ctLVJsN3pyRFAxaU41UkZzdEFseFdFeGtuUE1uYUVlbnNablVPMl9xS1dSWmUtb3Z4d0tlLXFaRXNrQnhaOUo4YjV3OEhpOV9aNWVmR3A5SDh0cFZZWkxaa3ZyU29SNEljSl83a2V3LVVoZ0RZc3lfS1RDRWc?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Billboard",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "github:f/prompts.chat",
-      "title": "f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-09-29"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-towards-safety-cases-for-frontier-ai-training",
-      "title": "Towards safety cases for frontier AI training",
-      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-09-29"
     }
   ]
 }
