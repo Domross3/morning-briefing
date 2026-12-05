@@ -2,6 +2,78 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmickfvx3lxte1dtutpce8tny11vwpmogdxnnfimvzoeurnegniqzrdm1jmwwzvykrfv3hpq0uxufz1dvv3tnrartm3stl6zjljuulimujnu2z",
+      "title": "Apply Now for the Rockefeller University Summer 2027 Undergraduate Research Fellowship in the USA – International Students Eligible",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DTUtPcE8tNy11VWpMOGdXNnFIMVZOeURNeGNiQzRDM1JMWWZvYkRfV3hPQ0UxUFZ1dVV3TnRaRTM3STl6ZjljUUliMUJnU2Z5Vm1uWXRXQ2s5UzBuUjNuRVhDWmJlc0RocjB2c3BPa2d5UQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmidefvx3lxte1mm3hvevfprtj4nluxwta3bxjpxzdlxzn0s2nprfhsnfa4mhrvewduznnzvwt5yzz5sewtulrmowvhstbzdfjga0numhdtqxi",
+      "title": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MM3hVeVFPRTJ4NlUxWTA3bXJpXzdLXzN0S2NPRFhSNFA4MHRveWduZnNzVWt5YzZ5SEwtUlRMOWVHSTBZdFJGa0NUMHdtQXIwZV9ja2Z3T3hBdFpPTDRZQ3BPUEdiaWEwVUZjbVJMc2ktWjJP?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmie0fvx3lxte16ddctwehfaxjay04ytnjad1o0nfbfm0luznzkn0rhx1nxzdriznzrrwp1afv2y05fqxrhtenvyuzldkvgnu16rxntr1k0mlj",
+      "title": "Applications open for Kansas’ Low Income Energy Assistance Program",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16dDctWEhFaXJaY04yTnJad1o0NFBfM0lUZnZkN0RhX1NXZDRIZnZRRWp1aFV2Y05FQXRHTENvYUZLdkVGNU16RXNTR1k0MlJobE5ON2NkQTB1d2NBM2xQTmlVc0tnNHRRVDBjNXVvOTVYQ2RqdXRYSFg4ONIBgAFBVV95cUxNaVhtWHJzNnlObVNGT2xUc1BTeDNRWU91MXNhdHZwVFhqVmdsU1FEX1lfUlBtU3AxZnFzSnh4MVFlSmlheDdxckJZdGVFdTREa2NGWFNDbW0tdTd2aGhZRjZzZEp5TlczQ3FnMHktVVB1cHJEZENBTDlrZGNza052bQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · KSN.com",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmieefvx3lxtfbpuuxrx0i5ulk3mug3cjfmcjzbmdzvv2noa3pvdu5yr3hzwhlqanvsofzrrvz4djn5ndlucgppzlzxak5sd2oyrlnwrwmtoex",
+      "title": "10 Scholarships And Grants For Adults Going Back To School",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPUUxrX0I5Ulk3MUg3cjFMcjZBMDZvV2Noa3pvdU5YR3hZWHlQanVsOFZRRVZ4djN5NDlUcGppZlZXak5Sd2oyRlNwRWMtOExuS1NBY182ek5odVRsWGotQVJDOUhzWV9iQ2tOMnJTR0VZdWNHMThlMg?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Forbes",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "github:unslothai/unsloth",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-measuring-capabilities-pacing-frontier",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "Hacker News:www-catpassword-com",
+      "title": "Cat Password Generator",
+      "url": "https://www.catpassword.com",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-05"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmizwfbvv95cuxpuezdqujcsnhxy0voqzbqc2hxtgniymc4etlhbxrltgi4wxzucvnqlvlzm3rwvhjlbddon01unlfnzjninnpnc25lqmnucuh",
+      "title": "Policy Backgrounder: 2027 Outlook: AI Policy After the Midterms – Scrutiny and Challenges Ahead",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUEZDQUJCSnhXY0VOQzBqc2hxTGNiYmc4eTlHbXRlTGI4WXZucVNqLVlzM3RwVHJLbDdoN01uNlFnZjNiNnpnc25lQmNucUhyX3VCUFctQUJlMC12cUVEelJKRmtrZVJQaWpuaVpCUHFGX1psc2NmcGd6aEJvX2cxUXJsNDhsN01sRngzNjNsc2dPTWRsa3B0bFBsVVY2bXZPcmh0NDQ3OGNwTXBFYUZ3UVdSM1BDSERPeWVvQnRWZ3dSZG1VdVJIcHpjOXJ6N2s?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · The Conference Board",
+      "sentAt": "2026-12-05"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmi6gfbvv95cuxqbhzcwnvsa1juzzqyul8yri1jqlzgzwnmmgtpwutfnzniy21snv9judu1y2lwru5sc3k1denmvjq4x1vzmdbyb2x0vwvzddf",
       "title": "What is IndiaAI Fellowship that offers students up to Rs 2 lakh for AI research?",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHZCWnVsa1JUZzQyUl8yRi1jQlZGZWNMMGtPWUtFNzNIY21SNV9JUDU1Y2lWRU5Sc3k1dENMVjQ4X1VzMDBYb2x0VWVzdDFLVVhPZEJUbVF3V3VCVGl6UW85STAxNmgtdDdTeGVkQUpTdURnQkNhM2UySXFrdkM0UldFVGhQVkNRWHZmNDIxSDhsNklpNzhPUVNZVXM4TldlQ2Rkd0VtdnNLN3BPbUtNZkQ4NDVhMnE5NDlaZjJaZHdqMi1mMXBwRHQ1Vl9sZlVxRDlMOGxCS1hiRWRxYWtWOVlDWG9DVEtjeEHSAe8BQVVfeXFMTml0c3dzSHloZWFRYjdlOU4yRThJZnRENEFOdHJuNGUwWl9QOHdWb0FqUVJyQWJTUDZlZXlXMzQ5U0sxR294MXlqVG1tWThHTzVabWNQOTlXVk5Vd3NoUHZLUWVPVWRSOGNFYWpqMXB0LXJudjgxUjVMM1RYWDZ2LWJZdnRELWZrblFyVlFHQlZBUm9OZlpvZXVvSGl1RGJNQXN0WVVZc3lITkhZYjJTS3h4SVZ5MzIzT3JiR0dGT19TQkZGdlJJTUJYaElCUjZfampUZnA2aTlxdHJ5UWc0b0NXWl9yU1J6U2RzSVVnN0k?oc=5",
@@ -3928,78 +4000,6 @@
       "section": "ai",
       "source": "HF Daily Papers",
       "sentAt": "2026-10-02"
-    },
-    {
-      "key": "Hacker News:github-com-kvoltmer-audionaut",
-      "title": "GitHub - kvoltmer/Audionaut: Audionaut professional audio editing and audio recording",
-      "url": "https://github.com/kvoltmer/Audionaut",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-02"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmihgfbvv95cuxnyvdgx09ulu8zsxrizvvmbgjacxfox0l1btutwfjlsvcwuflowuzzqtllynnrwfrimtnwu3nobgh5ugrvylkwudywzdvqzug",
-      "title": "New Mexico to jump into frontier AI regulation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVdGX09uLU8zSXRIZVVMbGJacXFOX0l1bTUtWFJlSVcwUFloWUZzQTllYnNrWFRIMTNWU3NObGh5UGRVYlkwUDYwZDVQZUgwakRXdlBPeTZuZnkxdzhTR1l5bm52T1ZBWndGTUxWeTk5cE4zelRqU2NzMmd2NU5RbTd1WDE1Zw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · Politico",
-      "sentAt": "2026-10-02"
-    },
-    {
-      "key": "github:NousResearch/hermes-agent",
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-10-01"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-disrupting-a-coordinated-model-distillation-campaign",
-      "title": "Disrupting a coordinated model",
-      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-01"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-what-work-can-robots-do",
-      "title": "Can we predict the jobs robots will do?",
-      "url": "https://www.anthropic.com/research/what-work-can-robots-do",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-10-01"
-    },
-    {
-      "key": "Hacker News:arstechnica-com-tech-policy-2026-09-immigration-advocate-sues-border-agents-for-demanding-his-cell-phone",
-      "title": "Returning from vacation? The government can search your phone without a warrant.",
-      "url": "https://arstechnica.com/tech-policy/2026/09/immigration-advocate-sues-border-agents-for-demanding-his-cell-phone/",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-01"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmipwfbvv95cuxowuteszn4vu5mbkv0nwhcrujqb1hktglgzdvzy0tqre9nbtdizuhwmgktaglltddomurqd0doc1zpq3hmdffnrngzsetrbwd",
-      "title": "Oregon Is Latest State to Move on Frontier AI Regulation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUtESzN4VU5MbkV0NWhCRUJQb1hKTGlGZDVzY0tqRE9NbTdIZUhwMGktaGllTDdOMURqd0doc1ZpQ3hmdFFNRngzSEtRbWdsZF9KZUl6NHJsSllackV0bXpVVVJieUNnRnY3ZDFPVXEzb042c2JkVm0yQ1UtREo5UmZUMndmUzlmbHJUNG9WWUJOVmEzb2tnZWh5b2JHc2p4ZDBpVG0zYw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · GovTech",
-      "sentAt": "2026-10-01"
-    },
-    {
-      "key": "hunter:job-boards-greenhouse-io-anthropic-jobs-5425724008",
-      "title": "Associate Applied AI, Rotational Program, London",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5425724008",
-      "section": "opportunities",
-      "source": "Opportunity · Anthropic",
-      "sentAt": "2026-09-30"
-    },
-    {
-      "key": "github:langgenius/dify",
-      "title": "langgenius/dify",
-      "url": "https://github.com/langgenius/dify",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-09-30"
     }
   ]
 }
