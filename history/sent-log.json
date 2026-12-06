@@ -2,6 +2,70 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmibkfvx3lxte5sr0xpx1fxv2dnena0mfvntvvwvdcxn2ppz1b5ofhjm2otty1qzl9vv25sswlbzhzraurey05gam1uwkzvenn3v1vzwvdvb1f",
+      "title": "Apply for the Fully Funded Global Youth Mental Health Research Fellowship 2027: Monthly Stipend, International Mentorship & Research Training",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sR0xPX1FXV2dnenA0MFVnTVVWVDcxN2pPZ1B5OFhjM2otTy1QZl9vV25sSWlBZHZraUREY05Gam1uWkZvenN3V1VzWVdVb1FuaERraHJabWFXYl84M1Nidy1pakhoN0xMdXdIb3lB?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmizwfbvv95cuxob0cxauvpwgl6vumwvxu1nxzlughmoej2m2vlv2jzmgjjbw9kq2lytxjsz2dsogtzzegyrhnoduw1dni4n2hnyjg4bmn3mjr",
+      "title": "Indiana pays Notre Dame for AI coaching for low-income entrepreneurs",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0cxaUVPWGl6VUMwVXU1NXZlUGhMOEJ2M2VLV2JzMGJjbW9kQ2lyTXJSZ2dsOGtzZEgyRHNodUw1dnI4N2hNYjg4bmN3MjRCMDNZd19MVTBhSUdBbFlGdnJIeHk2dWtZTWVYeTFqOXJ5WkFxclppc2MyeTJXUzhvazlfd05yUG9WU1I0MS1FR0NpbmNDZmlCQ0Z0TEd5Wnd1RmotaDFYeC0tLTYwcjkxUXd1bl9sVmdNNnlqRWVrVVFJQ1ZVcWRqSTVwMFNsT2c?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · South Bend Tribune",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmifkfvx3lxte9oedziatlhnc1nn2mxvl9mtwdjnlg1c3doavjvtmp3nhp3z3dzvjfjteloourwc2ttofotqy1hmgsttghheglgohjkzljalvj",
+      "title": "5 Cloud Certifications to Start Your Cloud Career in 2027",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OeDZIaTlHNC1nN2MxVl9MTWdjNlg1c3dOaVJVTmp3NHp3Z3dzVjFJTElOOURwc2ttOFotQy1hMGstTGhheGlGOHJKZlJaLVJSaEQxVlF0b2s4d24ybjYxWWcxTEJ1YU5tZmluRmFwVmp3cGFGRmNCc2NsRGlzQQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Coursera",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "github:NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://huggingface.co/papers/2612.04357",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "Hacker News:www-potluria-com-blog-local-models-are-good-enough-now",
+      "title": "alec potluri",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmickfvx3lxte1rv0htnzflqnbpu3vqtxcttxk5sjlhrglzmf9cr0fgq0pprdlhsldhcwmtsnbzvvgyekxpzezhtkjyeexhd3fdukvpa0vsvui",
+      "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RV0htNzFlQnBpU3VqTXctTXk5SjlhRGlZMF9CR0FGQ0ppRDlhSldhcWMtSnBZVVgyekxpZEZHTkJyeExHd3FDUkVPa0VsVUI1NHNSXzZlemdZZTd4MTY2UUNDTXVuTUxMQzB1X1RzZ1Iydw?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · U.S. Representative Don Beyer (.gov)",
+      "sentAt": "2026-12-06"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmickfvx3lxte1dtutpce8tny11vwpmogdxnnfimvzoeurnegniqzrdm1jmwwzvykrfv3hpq0uxufz1dvv3tnrartm3stl6zjljuulimujnu2z",
       "title": "Apply Now for the Rockefeller University Summer 2027 Undergraduate Research Fellowship in the USA – International Students Eligible",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DTUtPcE8tNy11VWpMOGdXNnFIMVZOeURNeGNiQzRDM1JMWWZvYkRfV3hPQ0UxUFZ1dVV3TnRaRTM3STl6ZjljUUliMUJnU2Z5Vm1uWXRXQ2s5UzBuUjNuRVhDWmJlc0RocjB2c3BPa2d5UQ?oc=5",
@@ -3936,70 +4000,6 @@
       "section": "legislation",
       "source": "AI Policy · WBAL-TV",
       "sentAt": "2026-10-04"
-    },
-    {
-      "key": "github:JuliusBrussee/caveman",
-      "title": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-03"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-practical-guide-building-gpt-6",
-      "title": "A model guide for the GPT-6 family",
-      "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-03"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-claude-frontier-academy",
-      "title": "Claude Frontier Academy: $100M to train 10,000 engineers",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-03"
-    },
-    {
-      "key": "Hacker News:tej-as-blog-aleph-alpha-kolibri",
-      "title": "Aleph Alpha Kolibri: How the Sovereign German LLM Works",
-      "url": "https://tej.as/blog/aleph-alpha-kolibri",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-03"
-    },
-    {
-      "key": "hunter:jobs-ashbyhq-com-notion-05e14247-17c4-4e98-9a13-53828a4e2f13",
-      "title": "Business Development Representative, New York",
-      "url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13",
-      "section": "opportunities",
-      "source": "Opportunity · Notion",
-      "sentAt": "2026-10-02"
-    },
-    {
-      "key": "github:firecrawl/firecrawl",
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-10-02"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-claude-shaped-science",
-      "title": "Claude",
-      "url": "https://www.anthropic.com/research/claude-shaped-science",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-10-02"
-    },
-    {
-      "key": "hf:huggingface-co-papers-2609-35690",
-      "title": "Agent Priors-guided Policy Learning",
-      "url": "https://huggingface.co/papers/2609.35690",
-      "section": "ai",
-      "source": "HF Daily Papers",
-      "sentAt": "2026-10-02"
     }
   ]
 }
