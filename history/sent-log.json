@@ -2,6 +2,38 @@
   "version": 1,
   "sent": [
     {
+      "key": "github:jackwener/OpenCLI",
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-security",
+      "title": "Security",
+      "url": "https://www.anthropic.com/news/security",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "key": "Hacker News:simonkoeck-com-writeups-google-formbox-django-template-rce",
+      "title": "How I Found an RCE on www.google.com",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-07"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmibkfvx3lxte5sr0xpx1fxv2dnena0mfvntvvwvdcxn2ppz1b5ofhjm2otty1qzl9vv25sswlbzhzraurey05gam1uwkzvenn3v1vzwvdvb1f",
       "title": "Apply for the Fully Funded Global Youth Mental Health Research Fellowship 2027: Monthly Stipend, International Mentorship & Research Training",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sR0xPX1FXV2dnenA0MFVnTVVWVDcxN2pPZ1B5OFhjM2otTy1QZl9vV25sSWlBZHZraUREY05Gam1uWkZvenN3V1VzWVdVb1FuaERraHJabWFXYl84M1Nidy1pakhoN0xMdXdIb3lB?oc=5",
@@ -3967,38 +3999,6 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "section": "github",
       "source": "GitHub Trending",
-      "sentAt": "2026-10-04"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-barclays-scales-claude",
-      "title": "Barclays scales Claude to upgrade operations and improve client experience",
-      "url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-04"
-    },
-    {
-      "key": "hf:huggingface-co-papers-2609-35259",
-      "title": "On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
-      "url": "https://huggingface.co/papers/2609.35259",
-      "section": "ai",
-      "source": "HF Daily Papers",
-      "sentAt": "2026-10-04"
-    },
-    {
-      "key": "Hacker News:nolanlawson-com-2026-10-03-why-dont-more-developers-use-the-platform",
-      "title": "Why don’t more developers “use the platform”?",
-      "url": "https://nolanlawson.com/2026/10/03/why-dont-more-developers-use-the-platform/",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-04"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmihwfbvv95cuxqwhrnr2nysxlxy1bnmejem0rvcvluqwq1b0p1bg5vzxvgaxj5al85rnles1u1wvdbwjy2a1plmjd4uhdzcun0bkldzno2slr",
-      "title": "Wes Moore calls for AI regulation at Baltimore summit",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHRNR2NYSXlxY1BNMEJEM0RvcVluQWQ1b0p1bG5vZXVGaXJ5al85RnlES1U1WVdBWjY2a1plMjd4UHdzcUN0bklDZno2SlRGdEVVbkxCeGFUWGNkYjFrc2RzUm5mY3NlV01KdHItajZseW1qNk9SanFYZW9lVVZwS1VETFN2cEU?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · WBAL-TV",
       "sentAt": "2026-10-04"
     }
   ]
