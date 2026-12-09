@@ -2,6 +2,62 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmi5gfbvv95cuxobgqtck9nd1znbxrxuln6wgdrnu5lnhngbho1ry1nqzlubu55oelymfvlbv9wcs1rvefqq05ysedputdnzuv1stzezgxidur",
+      "title": "Tennessee Tech reminds students of scholarship deadline",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObGQtck9Nd1ZNbXRXUlN6WGdrNU5lNHNGbHo1Ry1NQzlUbU55OElYMFVLbV9wcS1RVEFqQ05ySEdPUTdnZUV1STZEZGxIdURnS0tidktMd2QzTXZzMkdMRlBRcVFRWW5vNnNwYnVnWHQ4NmQ5Tl9WR25zYTFsSHB2Uzh0QkJNaU1mdWhHNHMzZkxKcHNlYVF6bjMxdUZjZ0REdHcwM25DZGhOWHRhelhJYzk4SVU1QmRwby1qeHdpX0dUd3RYOFAtTXppYXFNVExGdUhvSGliTk1EQnFFQkpYYlhXcWR5QQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Herald-Citizen.com",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiuwfbvv95cuxqve4tvfm5zvc3bfpsaxdhs25rnvqyv0gzqulutzzkwmduynfrd3plqnporna2uwvrslfrrxhubefyb2tpz3lqykr1x0rqqzu",
+      "title": "Forward Deployed Engineer vs Software Engineer: 4-Role Guide",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVE4tVFM5ZVc3bFpsaXdHS25rNVQyV0gzQUluTzZKWmdUYnFRd3pLQnpoRnA2UWVrSlFRRXhubEFYb2tpZ3lQYkR1X0RQQzU3R1J1NHZEMGltVmF2TUE5X0EyaTV2VGhxM2YtSExab1lKbFk0NDItNF8yNVlrNWhTRzhadVRIM2gzNXJTcHB2NVZIWTE0bHIzNVVDQU8yRTZJaW5KQlY1YTl3elZaOGc2ZEZkZnlLa1RMUzZN?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · explainx.ai",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "github:ruvnet/ruflo",
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-new-dwarf-planet-hidden-in-public-data",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.09310",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "Hacker News:asteriskmag-com-issues-16-we-are-all-playable-characters",
+      "title": "We Are All Playable Characters",
+      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-09"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmipafbvv95cuxpt3v0y2ntztd1c1bcnmrmq3f5vzrpvg9pnedvx0rgqmrxemq5atltq1duqtayue5ku044dnrwejdksjv6mxc2s0jrvvzumlf",
+      "title": "Va. General Assembly embraces flexible approach for AI regulation",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3V0Y2NtZTd1c1BCNmRmQ3F5VzRPVG9PNEdVX0RGQmRxemQ5aTltQ1dUQTAyUE5KU044dnRWejdKSjV6MXc2S0JrVVZUMlFTTXlqYzV4VHZ2dUZXcnhhSkUwYmZhRGRUOXVtUHZNRHpWOWh5SWN1OXh5TW9saHRQVlZaZ19YaG43bkVUZFNMRE1VT3ViazVCYVd2dTdQNEFqNTl4eQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Virginia Mercury",
+      "sentAt": "2026-12-09"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmiykfvx3lxte5wbfzmazdqb1q1zwtyruftajlxvhrjze50tdfsy2m3tjrrzvg0wtvzqwpuam8tsdrvwed3t0ndbddja2gzsuwxtfayajluyzn",
       "title": "US Humphrey Fellowship opens for 2027–28: 9-month fully funded programme with monthly stipend",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wbFZmazdqb1Q1ZWtYRUFTajlxVHRJZE50TDFSY2M3TjRrZVg0WTVzQWpUam8tSDRvWEd3T0NDbDdJa2gzSUwxTFAyajlUYzNyVjFYUjJ6NW9ub1lFck1pU2NB0gFvQVVfeXFMTTJlTzhFWXo3UDhNTVh2WWVWbVc1RkV5bkRjRFVoN01TbG1XdmJsYzU2ZnZtU0xCUGppVHpUYmVPaUFyeWVpYnJsUm55YWQwU2ZMUlZiQjVwNVhMWVdMbkVWOVhiaGYxdzY1Q0tFbGlj?oc=5",
@@ -3944,62 +4000,6 @@
       "section": "github",
       "source": "GitHub",
       "sentAt": "2026-10-07"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-advancing-computer-use-with-ironclad",
-      "title": "Advancing computer use with Ironclad",
-      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-07"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-atlassian-partnership",
-      "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-      "url": "https://openai.com/index/atlassian-partnership",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-07"
-    },
-    {
-      "key": "Hacker News:developer-chrome-com-blog-jpeg-xl-in-chrome",
-      "title": "Shipping JPEG XL in Chrome | Blog",
-      "url": "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-07"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmiv0fvx3lxte1vvdzmn2nvndfbogrbuwrkwjzivffmvvbpshhvumhonwhhngxwwfdjsnroyznfcxj6dxjon0thdjdvbxnewmflwdj1dvctu1h",
-      "title": "‘The clock on AI regulation is ticking’, warns UN rights chief",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VVDZMN2NVNDFBOGRBUWRKWjZIVFFmVVBPSHhvUmhoNWhHNGxwWFdjSnROYzNFcXJ6dXJON0tHdjdVbXNEWmFLWDJ1dVctU1hzNzExM3Z1QQ?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · UN News",
-      "sentAt": "2026-10-07"
-    },
-    {
-      "key": "hunter:jobs-ashbyhq-com-ramp-b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
-      "title": "Software Engineer, Forward Deployed AI Solutions",
-      "url": "https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
-      "section": "opportunities",
-      "source": "Opportunity · Ramp",
-      "sentAt": "2026-10-06"
-    },
-    {
-      "key": "github:earthtojake/text-to-cad",
-      "title": "earthtojake/text-to-cad",
-      "url": "https://github.com/earthtojake/text-to-cad",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-06"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-wayfair",
-      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
-      "url": "https://openai.com/index/wayfair",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-06"
     }
   ]
 }
