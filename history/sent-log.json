@@ -2,6 +2,78 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmicefvx3lxte1prfdoagrkyvnqoey2y3zrmgzrau9qy3bvlxbrzwjuuetsodzry0xfndlfmdbcszm5d3ffv0y3zduwcxlgrjnuohryexzzq0k",
+      "title": "Apply for the FDL Africa Research Sprint 2027: Fully Funded AI Research Fellowship in Cape Town, South Africa",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pRFdOaGRKYVNqOEY2Y3ZrMGZRaU9qY3BvLXBrZWJuUEtsODZrY0xFNDlFMDBCSzM5d3FfV0Y3ZDUwcXlGRjNuOHRyeXZZQ0k4RlU1dk5xb19xcDkzaXBIVXFvQVhVZWZTTEs4Zkp2dzk?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiz0fvx3lxte9qu3dgbhfuc1nwoudkq1oyltfidg1uc0pza1h3tue4awj1zhlqmld2btezcuhrmf9ervnwrxbtcvnwuml2azdssnflbhlfak5",
+      "title": "Center for Financial Inclusion (CFI) AI Research Fellowship 2027: Earn Up to $50,000",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qU3dGbHFUc1NwOUdkQ1oyLTFIdG1uc0pZa1h3TUE4aWJ1ZHlQMld2bTEzcUhRMF9ERVNWRXBtcVNwUml2azdSSnFlbHlFak5WSTlHdXhlQXBJeVQ4R01hcnV3Qm1jdjA?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbminafbvv95cuxpmvrxwvhwzzi2rum5uwnzmzfqtfzhnw92ehbta2g4tfhqogk2t0e3bjrjdut5ymztznn6zfm3wduzzgv1t1lqmlhnmwzhtfk",
+      "title": "FDE vs Solutions Engineer: 2.1 Job Postings per FDE, 0.55 per Solutions Engineer",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVRXWVhwZzI2RUM5UWNZMzFqTFZhNW92eHBTa2g4TFhQOGk2T0E3bjRJdUt5YmZTZnN6ZFM3WDUzZGV1T1lQMlhNMWZHTFktUnNic3R1WXpkWFZNQ080OWJ1U3lJUjFQRXdLdTYtWG1lYTRLcmNpZWxEb0VxNWZQemZWZ254WnBfcjZoZTR2NnhMR3F5OWh2cm85QmI?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · FourWeekMBA",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmi4afbvv95cuxprtbadvvyajzedk1btk5sejnmafhxohnavm9fyjm0owptbs1lrnlqtvnqng53nfv3dgvxc2hfeedtzmrkvuldchprsxgxz0z",
+      "title": "How to Attend Tech Conferences and Events for Free: The Complete Guide for Cybersecurity and AI Professionals",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRTBadVVYajZEdk1BTk5SejNmaFhXOHNaVm9fYjM0OWptbS1lRnlqTVNQNG53NFV3dGVxc2hfeEdTZmRKVUlDcHpRSXgxZ0ZiOUllcG9iajhlejN1S0JPR0JxVURYeXZ2NFlFVzdJUF9BTVVCWTFlSkdsT1Z5dXhKOGdFNXdkbmFPTThpTHpvNTRBNnNLcy1aUWNLWUZNa2NVckhPMEF5dWwtOFJJWmpJT2IwSmlDanFYM1hJOTdiazVHSDdJa0FLYlA4UTVLUlJ1aHg5cjJMRnlXUzFRNnZ6RQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Security Boulevard",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "github:affaan-m/ECC",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-acceleration-in-ai-capabilities",
+      "title": "Understanding the acceleration in AI capabilities",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "Hacker News:openface-co",
+      "title": "OpenFace — The Permanent Archive for Open",
+      "url": "https://openface.co/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiowfbvv95cuxqquvxu0cyztj0mjlxm0vmzkdrcgnsq1h4eu9bak5mtfltzi1sbzzzedbndlren3dkvjlxvlrpderxry1wwmcwwl9mbexougp",
+      "title": "Why AI Regulation May Be Optimizing the Wrong Frontier",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUVXU0cyZTJ0MjlxM0VMZkdrcGNSQ1h4eU9Bak5mTFltZi1SbzZZeDBNdlREN3dkVjlXVlRPdERxRy1WWmcwWl9mbExoUGpRLUNRbUJGSnFUTXhFVktNVTk5YmlzZGlvRmlNMVd0M0xwTThsOHNiQXF0LUFnVVN4ZFJhQU00UElDN0UwUHhuRXk3MFlxM3NGODhoMUUtRXRPeGJn?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · The Regulatory Review",
+      "sentAt": "2026-12-11"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmib0fvx3lxtfbcd1nwdkxbytndthu3egnrvnutc3zquv9od1j4wdfesujpu1rnbfk3z3q5twjgcghiegl5vjltmndhbktxaeu5alrsakrnc1n",
       "title": "University of Rochester iScholar Summer Research Fellowship 2027 for Chemistry Students Worldwide: Receive a Stipend, Accommodation, Insurance & up to $1,250 Travel Support (fully funded)",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd1NWdkxBYTNDTHU3eGNrVnUtc3ZQUV9Od1J4WDFESUJPU1RNbFk3Z3Q5TWJGcGhieGl5VjltMndhbktXaEU5alRSakRNc1NNajNtOEJHaFJoVy1xaDlHMElPWF9SWXV5V2o3RXotdw?oc=5",
@@ -3927,78 +3999,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUFoY1RabVEtUlBudGphaW02NTRiM0haMENCcU5FWEdmTlRMem1yRTNJSHJicmVyM1FiZmRZbVR6cmFfcUZndzhUc1pzeFphVHJSa3c0aDFpYzVuSzBNZ1U3UzJFN00ySlowQW42UTJibks3M1hBeHM3OVJGWktzcjZOYnV5RDhuemp4UHR0X0lraEtvX0JWSw?oc=5",
       "section": "opportunities",
       "source": "Opportunity · Opportunity Desk",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmifefvx3lxte1zvvrbn2lfsgp1smm4n1iyumjztdbzaee2djj0mnd0r2n0sfjcaknvewfmegp6vgf4qkvhchjttdffsthnbgpxbkpjyms2nus",
-      "title": "Indic AI Scholarship Program 2026-27: Eligibility, Benefits, Documents and How to Apply",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZVVRBN2lFSGp1SmM4N1IyUmJzTDBzaEE2djJ0Mnd0R2N0SFJCakNveWFMeGp6VGF4QkVhcHJTTDFFSThNbGpxbkpjYms2NUs0N0xabFI3WVdPdDdqZmsxUVBnVFREd3g5X3V0dlFBSi1keGdHcW14c2FFUFE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · College Mentor",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiigfbvv95cuxpblf4wezadth2tw81mhrlduzxzld1q3ffbjuwr1axmm4xrlm4c0f4lxzmrkutlvvgvf9qy0lur2rrvljqbvq3vvu1qwu0oel",
-      "title": "Low-Income Home Energy Assistance Program now open through Sep. 30",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPblF4WEZadTh2TW81MHRldUZXZld1Q3FFbjUwR1AxMm4xRlM4c0F4LXZmRkUtLVVGVF9qY0lUR2RRVlJqbVQ3VVU1QWU0OElZTkJ2UnhJWldNc3B3aFlFSVhKS2RWbTdDVmxqZUtMZ1gzMWJyMGoxc3FzMnpSZEc4dkVMUTdtcTd1Q3c?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Yahoo",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmi8gfbvv95cuxox3lwefe4ymvzntbrruzsluxhbkv4tnjquulozen1mzberuduawdxzjjtree5x3njwuzistuwxy1muurqnxh1wu9ndks1zmh",
-      "title": "Insight Partners Launches Forward Deployed Practice, Anchored by the Industry's First FDE Advisory Council",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX3lWeFE4YmVZNTBrRUZSLUxhbkV4TnJQUUlOZEN1MzBERUdUaWdxZjJTREE5X3NjWUZiSTUwXy1mUURQNXh1WU9ndks1ZmhEaU5pakpHd0haSldFb1R5TEZXcmdVenFOYktlN0N1NHF3VklZQnpWMm8wVlgzVXF3WkR1RUtjLXllakJTSVFOdUZiMXlSU0RhdmxQWkJYc3VKbFBheTVsODVsMXkwTXJIRlctUHROdnpFYzQ0cTNxWERyWm9tQzRxVVN3YkhsVEhweGk3enZ3Sl9OWFJDcVZaY29PZHViRWdRX0IyT3AzanBwQQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · PR Newswire",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmikafbvv95cuxqzwhitzrozmz3d3vdqnzloedor29zrwhvqxlta0prn2njzzdytl9muhdobkplrglmb19bt1j1q3gzsed6re5isdnbtxz5rle",
-      "title": "Gulf Sturgeons and Artificial Intelligence: DOCS Student Wins Graduate Research Fellowship",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWhiTzROZmZ3d3VDQnZLOEdOR29ZRWhvQXlta0pRN2NJZzdYTl9mUHdobkplRGlmb19BT1J1Q3gzSEd6RE5ISDNBTXZ5RlExTHU1S3ZNVkNRdTFaTjNUVzB5a0luMnAyOWhZb2ZUY0NYa3d6ZUh4MkpBaWhGXzRpR01CdjZlT21SblppelZob0Y?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Louisiana State University",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxtfa3s3nrd2z0q3zhvnpcc01vu2nda2hpcvk0ws1ezhvmtgtzd0tszgw5q295aljjeg05yxvhuepfteldm2nec3npnvzzndhws3g",
-      "title": "How AI is redefining Wall Street jobs — and boosting demand for this new 'hottest skill' by 1,721%",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3S3Nrd2Z0Q3ZHVnpCc01VU2NDa2hpcVk0WS1EZHVMTGtZd0tSZGw5Q295alJjeG05YXVhUEpFTElDM2NEc3NPNVZZNDhWS3gwMURVc3ZrcXU3OFdST2NYQWZRYkNlZS1hbjA5TEIwRGVWRmhWWFHSAXtBVV95cUxPSnpUWW9lVzZfYUlaX2RqbGZhSkZiODFfQkUzUEhWc3RMYzhoR2JSQmtxXzlfbnkybHVZOE9CdzBXM1R1OWVaekdWUEc1N3BDam1KcmJKZjNPY1BvaXN6cTRqbl9wY1liMGsyUlFGWTF2TXp2SmZwQnB6cFE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · CNBC",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmimwfbvv95cuxowe5fqutym0lnv1f3sgffdxdkrjm3zxduylrlngjyujhxs3vdx1horjblteu1q21wntzncdjwetjnthy4wxbdcmlst0vrv3f",
-      "title": "FAPESP launches call to attract young investigators from abroad",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE5fQUtYM0lNV1F3SGFfdXdKRjM3ZXduYlRlNGJyUjhXS3VDX1hoRjBlTEU1Q21WNTZNcDJweTJnTHY4WXBDcmlST0VrV3FETVJJNk1wdXZ4bndfTk42UXdLbjRXWU5OcW9rdVBJU1oxN0ZpbkFURFZyN1hLdUR0a0J1SHdvdGFiMmFPQ2FnVlVXU2dPX3pSVkhlSQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Agência FAPESP",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "github:morluto/rea",
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-sharing-ai-progress-in-mathematics",
-      "title": "Sharing AI progress in mathematics",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-08"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-cyber-verification-program",
-      "title": "Expanding the Cyber Verification Program",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "section": "ai",
-      "source": "Anthropic News",
       "sentAt": "2026-10-08"
     }
   ]
