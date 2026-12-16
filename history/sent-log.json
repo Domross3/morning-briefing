@@ -2,6 +2,70 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmic0fvx3lxtfbbrmfmbfb6enduemg4rtrmqjlubuvbdwp1dvbqn3iybtzyls1mtkzrmjrpbhdhbxyyq095unryywc3u0p0awvuandyswjpx0x",
+      "title": "Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiqafbvv95cuxqmw5sujhrwgpvq3f5dni3m05pntbyu0h2svvsn1lhnejfavrju1bxtlzwu0dnyky3y3vqlxnkzunfuuframxjn0hhbvk4tzn",
+      "title": "Applications open for Oklahoma DHS Low Income Home Energy Assistance Program",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMW5SUjhRWGpVQ3F5dnI3M05pNTBYU0h2SVVSN1lhNEJfaVRJU1BxTlZwU0dnYkY3Y3VqLXNkZUNfUUFRamxjN0hhbVk4TzNkZUp3dGJ3YUtsbG9pSjd1LThXZUFMb1Uya05fR2hnRUExMlB4Q09qUjl6c2kzX3JXc1I5YktCWWh6S3JVV2ZGekE4bjJiN1R4SjJvbjJ0eHNYS2RMaWpHRnLSAbwBQVVfeXFMTVcyelo1YVpQeUpEWFVodjN3bWN3NURlVDNFWG9ZWU1CZ3NiUk9KUnVKT3FZanY5SmFBWlhHblZiYzZZOTg2Y2Utel82TkpCejFsMHRqQkJzc3ZDbWJvVzR2YThSQlRRYVVBbTNFbTFvSjVUcEkxeDE5c093aU84T0ZieTdGd2t3QmhnRWR0OFZ4T0tUUEd2UkJoMEZWdUl6Y0NlbEFzQVhySVB3TTZmczdZSnBYM09FOVlPM2w?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · KSWO 7News",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte9tnnjhelffdfpuavytr2rwttg4cum5r2gxbu8zqjrxvlvxz3zut19yqmdydexzogezwwrxnzbfz2jnevjowhkwuhhsunnlb09",
+      "title": "Why Hiring Can’t Fix the Enterprise AI Deployment Problem",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tNnJhelFfdFpUaVYtR2RWTTg4cUM5R2gxbU8zQjRxVlVxZ3ZuT19yQmdydExZOGEzWWRXNzBfZ2JneVJOWHkwUHhsUnNLb09SYlhfbjNPV2pDQlpuRzl1NHY2eHJhcVQ3cV9lbWZnM1lVOEhzNlE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Unite.AI",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "github:shanraisshan/claude-code-best-practice",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "OpenAI Research:openai-com-business-customer-stories-deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "Hacker News:twitter-com-artificialanlys-status-2133008110524805444",
+      "title": "Artificial Analysis (@ArtificialAnlys) on X",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmilgfbvv95cuxpmhpab2m4rlbuc1feb01mmeuycw1nuhl0sffynevoawzmzwpiskvlsjr3qvfiaxfjnv8ywgfmyjrwd3rysldzogjrnznjzmz",
+      "title": "Gov. Spanberger announces AI regulation and safety agenda",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpab2M4RlBUc1FEb01mMEUycW1NUHl0SFFYNEVoaWZmZWpiSkVLSjR3QVFiaXFjNV8yWGFmYjRWd3RySldZOGJrNzNJZmZQM1h0cEZ0NmVCN1p6VGctZUgxODlnQjNQTl9ELVVtNUFoYWREU0FBSzRfX1hwYndsbHA3blFlV3Y0RnBjTzlJam5XRTZtdnc?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · WSLS",
+      "sentAt": "2026-12-16"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmipafbvv95cuxonjhqsxdyng5ksvnbdzlamlbewm91dhjjlurucnvlcvhun19zmu1onxfyrfrns28wlxdovw5en21im3dwd3ptvglyuenirlz",
       "title": "Applications Open for AIM Safety Fellowship for AI Security - fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONjhQSXdYNG5kSVNBdzlaMlBEWm91dHJJLURUcnVlcVhuN19ZMU1ONXFYRFRNS28wLXdOVW5EN21IM3dwd3pTVGlyUENiRlZJeURYQVlGZHhLajRwZ28zU1ZYVmJiZ3BlRjFXRkNQaU1KdHhTRk5QTnhTOEVaWUNqYWFOVkVLRVp6RUtaRVZ0MGZZTWxqOTN6YWdaNldZTkl4bnlRatIBqgFBVV95cUxOZmo5SmpKcTMtOFJ6bFBsa1VnTmRxaURmY0F5Q3huRldpV0prZEJuVGhNRXRrVVdjZzEwNVhJLVJNWEpVVGctZzlqaWNaODUwLThNTzBGY1VCRHRyQTgzVkJJdVg3VGZYaGdMRlNsa3FLRWx5d3JGdS1PaDBHWlF2aFpjTUN4VG9xWHlncWdRaDdkdXNpZ082VGFGcWVlUDNHcGZWME5Yb2ktQQ?oc=5",
@@ -3936,70 +4000,6 @@
       "section": "ai",
       "source": "OpenAI Research",
       "sentAt": "2026-10-14"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-singapore-office-opening",
-      "title": "Singapore office and government MOU",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "Hacker News:swedenherald-com-article-tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
-      "title": "TV4 postpones show after AI agent erases edited material",
-      "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmixgfbvv95cuxnmdfkujn4mkl1alb2uwtxme82rexma3bus0u2wuuzmgq3am41vehjbefymjzir3yxswpzcg9gtljfwlduahdjuuvmbxl0u3p",
-      "title": "Opinion: New York still needs more AI regulation",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMDFkUjN4Mkl1alB2UWtxME82RExma3BUS0U2WUUzMGQ3am41VEhJbEFyMjZIR3YxSWpzcG9GTlJfWldUaHdJUUVMbXl0U3p5WS0xYlJSVEZrY29OYWlnNmthOThoeFZrYWF1NkhZWHEzM0NPWDdvV2F3a2c0ZmRKNXY4VjJ0bmtOdUl4bXhKZVNGMjluOGRkaTRMNTlIcWUzdENqYkp1bHBmVFNRM0wwLWJPM3pJZG1kRVVGYndGcERVVlFUUmc?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · City & State New York",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmizkfvx3lxte1znjezc1ixutjunwnlzjawtno2m295vwc4qtrhcjludjbcbgflqnzeq3a1wjd5oe13rjc5envvtudvegrqzvzxc01ywhdsnxr",
-      "title": "OpenAI adds 200 Dublin jobs, launches Applied AI Lab",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNjEzc1IxUTJuNWNLZjAwTno2M295VWc4QTRhcjlUdjBCbGFlQnZEQ3A1Wjd5OE13Rjc5enVVTUdveGRQZVZXc01YWHdSNXRNVzFuYWY0Z2VhNDNTSHJNX1NCR2w2Zw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Quartz",
-      "sentAt": "2026-10-13"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmijgfbvv95cuxnug5pr085medwvhpiludkrm1ivuducjfgtff1zxlutne1tum5wvjhzetrbwhhc0xyy1i2vgk3mjhrcehuzf80utfvz2zymkt",
-      "title": "Three Public Health Graduate Students Recognized Nationally at Health Advocacy Summit",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUG5pR085MEdWVHpiLUdkRm1IVUducjFGTFF1ZXlUTnE1TUM5WVJhZEtRbWhHc0xYY1I2VGk3MjhRcEhuZF80UTFVZ2ZYMktSNkVmeXgtNjNWWVhlLWIxdmJuLVhBWGYwOFg2R3pkemRMZEdRUlFqOVpKbVVfanlfX1g4SGp3MEFKNDhfUFVn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · University of New Haven",
-      "sentAt": "2026-10-13"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmibefvx3lxte9nytvnn1ppvlc0wlrttum2cdrxv3fovxddrng2tllondr1uvhzqvdknzyxukjrv0dyethbuff2u3z5wwhhczvmd1hsa25vztf",
-      "title": "AAAI-24 Sponsor Program - The Association for the Advancement of Artificial Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYTVNN1pPVlc0WlRtTUM2cDRxV3FOVXdDRng2TlloNDR1UVhZQVdkNzYxUkJrV0dyeThBUFF2U3Z5WWhHczVmd1hSa25VZTF4aVNEcmtaMk5KVzFRUXRGbEVSbnlFM1BXRkFjeQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · The Association for the Advancement of Artificial Intelligence",
-      "sentAt": "2026-10-13"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiqgfbvv95cuxnc3nmseq0zgnmmu84ne01zutsbhdfr1rtb1zsd3jjv3bdt09mtm5zuklbdkjbc0ryrjfkrtiwuzhhnmhosevhefrldmneaxb",
-      "title": "Anthropic Is Betting Its Enterprise Future on Engineers Who Live at the Client",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3NmSEQ0ZGNMMU84NE01ZUtsbHdfR1Rtb1ZSd3JjV3BDT09mTm5ZUklBdkJBc0RYRjFkRTIwUzhHNmhoSEVHeFRLdmNEaXBMMXY3VkpWMGM4WUR1R1BReXFoenpmMmNud1JNVmF5MVc5M2tCYUxCWHlybjFXQ3A2VHpLV3VYb0VzZWhWM3VmUGdGS01NVG1xaHAzNFVCU0lFT29IMHNqbDBfdw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Startup Fortune",
-      "sentAt": "2026-10-13"
-    },
-    {
-      "key": "github:vercel-labs/skills",
-      "title": "vercel-labs/skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-13"
     }
   ]
 }
