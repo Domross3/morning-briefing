@@ -2,6 +2,62 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmia0fvx3lxtfblzkpkvmpalw5kmnb1cvrvukjyc0x4mffky0zxnjvwx3bydzh0mmrwqxpkdvppbglwq3zcyxb4sxa2nng0nljbdlnxvtbfr2l",
+      "title": "Fully Funded AI Safety Research Fellowship 2027: MATS Programme Offers $19,200 Stipend, Free Accommodation and Travel Support",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlZkpKVmpaLW5kMnB1cVRvUkJYc0x4MFFKY0ZXNjVwX3Bydzh0MmRwQXpkdVppbGlwQ3ZCYXB4SXA2Nng0NlJBdlNXVTBFR2lmTTdPV1lyMFZLbjl6N2l1ZFlBUUJxTFRodGs4?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmia0fvx3lxte5erlpore9kek10zhhoenaxm0vmrwrjogw4r0oywuo3oxpmrhnkm3bgsufjqw5iav84uuh5smx0yzcwtw5jcjnsr19fyzfdtvv",
+      "title": "CAIS Research Fellowship in Germany 2027: Fully Supported 3–6 Month Research Opportunity in Bochum",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ERlpORE9Kek10ZHhoenAxM0VmRWRjOGw4R0oyWUo3OXpMRHNKM3BGSUFjQW5IaV84UUh5Smx0YzcwTW5jcjNsR19FYzFDTVVBZ2Z6NElNdnIyOHJjcThBR3J3aWo1WEwweU5Z?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "github:mattpocock/skills",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "Hacker News:news-ycombinator-com-item-id-50933107",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiqgfbvv95cuxoqwhkqxlwqwn5uf9tt0ncs0m4rzgxy3c1zwvqv282a093uvzvanpiqxmtrjfzbnlzwk9uxzdiv1buv0pqrmlasxj0twc5uzv",
+      "title": "AI Policy Agenda for the 120th Congress: Affordability and Accountability",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWhKQXlwQWN5UF9TT0NCS0M4RzgxY3c1ZWVqV282a093UVZVanpIQXMtRjFzbnlzWk9UXzdiV1BuV0pQRmlaSXJ0TWc5UzVCQ0g5MUt5YWMyNGNPSFlDdWVSdUxiWFd0NEdwWHU2dER5RE0yQU94WFJtWFVoTk13VWVJa3BwUUJuNGQwXzdfNkFrcXNMamt2dXY0OEZrZUEyMGpyaElTMERrQQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Ash Center",
+      "sentAt": "2026-12-17"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmic0fvx3lxtfbbrmfmbfb6enduemg4rtrmqjlubuvbdwp1dvbqn3iybtzyls1mtkzrmjrpbhdhbxyyq095unryywc3u0p0awvuandyswjpx0x",
       "title": "Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRmFmbFB6endUemg4RTRMQjlubUVBdWp1dVBQN3IybTZyLS1mTkZRMjRpbHdhbXYyQ095UnRyYWc3U0p0aWVUandYSWJpX0xYeXItTFkxX0xHcm02QVB1a1N2LW01djUtalFTLS1XRGUxRkE?oc=5",
@@ -3944,62 +4000,6 @@
       "section": "ai",
       "source": "OpenAI Research",
       "sentAt": "2026-10-15"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-third-moment-research",
-      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
-      "url": "https://openai.com/index/third-moment-research",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "Hacker News:www-theguardian-com-technology-2026-oct-15-israeli-firm-digital-ads-enabling-installation-of-zero-click-spyware-researchers-say",
-      "title": "Online ads weaponised to deliver ‘zero",
-      "url": "https://www.theguardian.com/technology/2026/oct/15/israeli-firm-digital-ads-enabling-installation-of-zero-click-spyware-researchers-say",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmijgfbvv95cuxoszzonmd2njbtywfydeh2b1btqulddlqzqmrlx1nmzjjrcejdczn1lurrm29dbdfznxj0ckxfsxhzx1rknlvyu044mehotxz",
-      "title": "NCAN Takes Vegas: 2026 National Conference Tackles AI, Policy Threats, College Value, & More",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzZoNmd2NjBtYWFYdEh2b1BTQUlDdlQzQmRlX1NmZjJrcEJDczN1LURrM29DbDFZNXJ0ckxFSXhZX1RkNlVYU044MEhoTXZsZmxJLWFwaWVwanUwRmFUWVlSd0VlYkRFZ1RlMlRzcXQwTjRta0RQenZpQjJsU1RCM0ZwRXlRR0lORzJadG13?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · NCAN",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmivkfvx3lxte9tb3fcdvhfruq0qnz3yxbmcjjunfbxylk4bmhmowh4thpxtffflwzmtva2ckozzc1cshzuatv6v3bocf8yzvzauzm3s1dsbhb",
-      "title": "i-SEA Fellowship 2026 Singapore: Fully Funded for Student Content Creators",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tb3FCdVhFRUQ0QnZ3YXBMcjJuNFBxYlk4bmhMOWh4THpXTFFfLWZmTVA2ckozZC1CSHZuaTV6V3BocF8yZVZaUzM3S1dsbHBJNVl1Q3Bn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · aksfellowship.com",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiz0fvx3lxte9zmuszwjzjsllxvlm2t2uyujj2njhoq3hpz0zuwffov2v5nglszuxtrv80bxnjvuvkdhh5m0d6vi1wytlkdwh6sc1st2nftkv",
-      "title": "OpenAI adds 200 Dublin jobs and builds its second applied AI lab",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMUszWjZjSllxVlM2T2UyUjJ2NjhoQ3hpZ0ZUWFFoV2V5NGlSZUxTRV80bXNJVUVkdHh5M0d6Vi1WYTlkdWh6SC1sT2NFTkVXWVJjeU9taG5NVFBfZ084QjhMVlZQTU0?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · The Next Web",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "github:ifixai-ai/iFixAi",
-      "title": "ifixai-ai/iFixAi",
-      "url": "https://github.com/ifixai-ai/iFixAi",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-14"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-the-eus-next-chapter-in-ai-is-agentic",
-      "title": "The EU’s next chapter in AI is agentic",
-      "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-14"
     }
   ]
 }
