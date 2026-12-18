@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmibkfvx3lxtfa5m00zzwz6owgtwwvoutbrwm1iuktaqvztotfldc1rofdmu3rys0h6yktummrhedhpuzazrdznd1dwwfayagwwt2hur2ztqzl",
+      "title": "OpenAI Foundation Fellowship 2027: Two-Year Paid AI Fellowship for Software Engineers in 20 Countries",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5M00zZWZ6OWgtWWVOUTBRWm1iUktaQVZtOTFldC1rOFdmU3RYS0h6YktUMmRheDhPUzAzRDZnd1dwWFAyaGwwT2hUR2ZtQzlKdnJGR3lTbmtxaDNibUhSY1VjbjJWemNuSFQ4SEx3?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmivgfbvv95cuxqstrowglystnuvdl3tfhtu09sodvyumitwfbbq2pecvpkas1qmtl1v01umghoq3lmvkxumda3zfrzr1bucfzjm0ztyvi4a0r",
+      "title": "Texas Tech Launches Final Ride Scholarship for Students in Their Final Semester",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTROWGlySTNuVDl3TFhTU09SODVyUmItWFBBQ2pEcVpKaS1qMTl1V01UMGhOQ3lmVkxuMDA3ZFRzR1BucFZjM0ZtYVI4a0RnOUdCcUwtUUZaYkV4a25tVEZob3NWRDNCcEZWbWRvb1JzS3Z1MWxSbWhhaGM2LVZSTjZDOHctVUEwRi1EQnhkX3o0MXhyRUZsQ3RCLXloWlBiNnFFRk0zYVlqMGp2X3FSZGlhZ2RnY0Y4YlJWRXhn?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Texas Tech University",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "key": "github:fastrepl/anarlog",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "key": "OpenAI Research:openai-com-business-customer-stories-ollive-ai-decisions-api",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmivwfbvv95cuxnejgxcldddkpntfl5ehlcbukyteztdhzmeghmswrduendnerzew56uvd5rddjzlfrwnpkn0joqw5mqvjmmmdrc0zfbmtlqju",
+      "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejgxcldDdkpNTFl5eHlCbUkyTEZTdHZmeGhmSWRDUENDNERzeW56UVd5RDdjZlFrWnpkN0JoQW5MQVJMMmdRc0ZFbmtlQjUtNU5rZHRtU2x5eEhPWmxUY2dQSjN6LXA2RFotNy1Ed1ZwM2dFMGN6bTdFa09fZ1BrVUtmR0gtOTBUNWpOcnBfaDdIMU9vTTVKVkI5WFQzdWtQRnJkM0dlblZFUDc2VmNEdGZUekgyOENsRG5YVE9rWQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Nextgov/FCW",
+      "sentAt": "2026-12-18"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmia0fvx3lxtfblzkpkvmpalw5kmnb1cvrvukjyc0x4mffky0zxnjvwx3bydzh0mmrwqxpkdvppbglwq3zcyxb4sxa2nng0nljbdlnxvtbfr2l",
       "title": "Fully Funded AI Safety Research Fellowship 2027: MATS Programme Offers $19,200 Stipend, Free Accommodation and Travel Support",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlZkpKVmpaLW5kMnB1cVRvUkJYc0x4MFFKY0ZXNjVwX3Bydzh0MmRwQXpkdVppbGlwQ3ZCYXB4SXA2Nng0NlJBdlNXVTBFR2lmTTdPV1lyMFZLbjl6N2l1ZFlBUUJxTFRodGs4?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "ai",
       "source": "Anthropic News",
       "sentAt": "2026-10-16"
-    },
-    {
-      "key": "Hacker News:www-jamesfmackenzie-com-2026-10-13-i-love-software-rendering",
-      "title": "I Love Software Rendering",
-      "url": "https://www.jamesfmackenzie.com/2026/10/13/i-love-software-rendering/",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmivafbvv95cuxowk5qowt6v0n1rey4m1btmjzdowtidvjjz2rdvkr4qxmwzmx6ajr2bnd3wfv1tlzsmgcxmjaxunfyd1lxcedtwlfxvwkyaex",
-      "title": "California's 2026 AI Legislation Wave: New Laws Target AI Throughout the Employment Lifecycle",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWk5QOWt6V0N1REY4M1BtMjZDOWtIdVJjZ2RDVkR4QXMwZmx6ajR2bnd3WFV1TlZsMGcxMjAxUnFYd1lXcEdTWlFXVWkyaExyMllZbFVZRW9KdF9KT3ZDeE9tM0JuMzZOYnZqSEE1WWh0T21keGN2NWFSbVNzaTRRckdYQW41T3RkZDRTY3ktVk5Ba0JPWkRfRGppVWtXTVhnMFkyOE02Rm0wUkFjdHJqZ3NuT0Nrb0FQWDFvRw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · Littler Mendelson P.C.",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiw0fvx3lxte10avhirklym1vru1fhdgrgsvrdnm9luxnsymc4tvn4tl9ycjvuvednn3ljzwlqnkw4r1jmwxnxetzyexpyntbxzeutn1zpvy0",
-      "title": "Call for Applications: Impact AI Fellowship 2027 – Digital Society Blog - Alexander von Humboldt Institut für Internet und Gesellschaft",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aVhIRklyM1VrU1FHdGRGSVRDNm9lUXNsYmc4TVN4Tl9ycjVuVEdNN3ljZWlQNkw4R1JMWXNxeTZYeXpYNTBXZEUtN1ZPVy0tQ2lRTmpPdnd1b2c?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Alexander von Humboldt Institut für Internet und Gesellschaft",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiwgfbvv95cuxnnwjjc0ztcg1fmzjpdekyq3kxb3c4bfrqrujjvwzieknrtza4tthkn1rhbwtlakm0bkdadfhtqmrdngl6qtntakjgwwl2rfd",
-      "title": "Elon students help lead international journal issue on AI and undergraduate research",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWJJc0ZTcG1FMzJPdEkyQ3kxb3c4bFRQRUJJVWZiekNRTzA4TThKN1RhbWtLakM0bkdadFhTQmRDNGl6QTNtakJGWWl2RFdRR3RoNE9SR2NfMmVHM3U4Y2oyTEQ4VDNVVkVHWl9adS04YXhJZFRIZnVWaEVDZTBmdThHbzZIc3ZQWXJHNnRxQ3N4Q2J1VW56NTFKdExuLXFhZG9nSW0yT1BydkhnUmZtSHJjenJ3UHFHZkN0WHJwcWh3UQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Elon University",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "github:ollama/ollama",
-      "title": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-10-15"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-amp-beyond-coding",
-      "title": "Amp puts AI agents to work beyond code with OpenAI models",
-      "url": "https://openai.com/index/amp-beyond-coding",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-15"
     }
   ]
 }
