@@ -2,6 +2,86 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmib0fvx3lxte1ivjradmtlbhvxd1fpndmyvjr4b2sxnnvumupzludwoxhfbxfsqklycxi1cxhxs3pqq3psoe9uwun4wem5stvus1powmfbeer",
+      "title": "Apply Now for the 2027 Public Voices Fellowship | Fully Funded Global Fellowship",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iVjRadmtLbHVXd1FpNDMyVjR4b2sxNnVUMUpzLUdwOXhfbXFSQklYcXI1cXhXS3pQQ3psOE9uWUN4WEM5STVuS1poWmFBeERGeHhYSjBiTDU2RG9kTFVfNVFjZVo1aV92ZWtrZjBCMA?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte16ykv4lvbkauwyelrmz2pjctvxrfzqeejdyzfqwkvnt3vsr3g4tlu1vl9xckhlchfwt3nvm2nios1cnw05uwf6a3zaync5rkt",
+      "title": "Public AI Policy Fellowship 2027: $1,000 Honorarium for Policy Professionals in Washington, DC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16YkV4LVBKaUwyelRMZ2pJcTVxRFZqeEJDYzFQWkVnT3VsR3g4TlU1Vl9XckhlcHFwT3NvM2NIOS1CNW05UWF6a3ZaYnc5RktMUlV4WElpdHBvWjBJYnZUTGpNVDh4dTdVTUdzSEdQSktfUmF1RHc?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmihafbvv95cuxpbjlin3z4offkoxrxd2rsbxrrwwtksek4cwdfvgtrx1vuddc2vuxmqjflrmzum0u5qne0ctvmow9xmmdfswzusm5eqjrrwlg",
+      "title": "Microsoft Data Centre Academy 2027: Free Training – Apply Before December 18",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjliN3Z4OFFKOXRXd2RsbXRrWWtkSEk4cWdfVGtRX1VudDc2VUxMQjFlRmZUM0U5QnE0cTVmOW9XMmdFSWZUSm5EQjRrWlg4dUtJWF9JRVVzNTJDLUNwNEkyYWJvcE44LXg0dW9rUTRZTGpLV1UySlpsTWpiM2kwRmFvTjE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · MSME Africa",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmi0wfbvv95cuxnx3f1tmv6cwq2adjwtuvvak1xdhv4t3z2vfrxvgvay3bnvuw2wlvdrxryuw5im3ruymi2ltlhdnduc1btqi1xznuwakzwsvm",
+      "title": "Free Tech Scholarship for Africans",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3F1TmV6cWQ2aDJwTUVVak1xdHV4T3Z2VFRxVGVaY3BnVUw2WlVDRXRyUW5iM3RUYmI2LTlHdnduc1BTQi1xZnUwakZwSVMzWkZ6cWpKb244bXpEeGEtY1h6VDdXR2N2dUdVY1hiclF4WXVabVRSVHBFd1d4UEcwQXVsVHZLMlJiNl84MldxSkZsc1NQS3ZRakVraEkzNGh6SzV4SUlhMTVOdmVVYUFNU2RCYkpXNkx6cy12dlJFUUxQdXFGQ3doQmc3LVdRMnJhVlhN?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · MSME Africa",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmigafbvv95cuxnenzfuvhlz3bowjrpz3dlnxhvzgnxa2prr0duzf94bmnuetixa1o1nze5n1ltee1xx3r5d2t0u2n5rfzqy3zgtupxohnvcfl",
+      "title": "Junior Research Fellowship Opportunity at UNU Macau",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNenZFUVhLZ3BOWjRPZ3dLNXhvZGNXa2prR0dUZF94bmNueTIxa1o1NzE5N1lTeE1xX3R5d2t0U2N5RFZQY3ZGTUpxOHNVcFl0OFdfbXlxeVVtVlBJS2F5X2hPUVVBNXVFUGNoSUI0M2FkTXZCRm9Fb3ZSZG1YNFl1Tw?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · UNU | United Nations University",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "github:HiveForensics-AI/knolo-core",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-research-progress-on-flashprove",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "section": "ai",
+      "source": "Anthropic Research",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "Hacker News:news-ycombinator-com-item-id-50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmi6afbvv95cuxpagzhtejyx3zfvtbotvzbzwtovllvckjzy19zthrxwglfuko1wk53dmx2smvaoxvou3zxsnryr0drnxpgr21zcti5n01fvnh",
+      "title": "LDF Welcomes AI Bill of Rights Framework, Urges Stronger Civil Rights Protections as Principles Become Legislation",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGZhTEJYX3ZfVTBoTVZBZWtoVllvckJZY19zTHRxWGlFUko1Wk53dmx2SmVaOXVoU3ZXSnRYR0drNXpGR21ZcTI5N01fVnhHOHlDdTg3cUlhNUFGbHlJcEtJZW5sZm9ORjA2MTEwN2lHTVhIcWhvU1hBR0lyZGNxR0VfSmg3czdBUnRFVUtpZTB4N2VJTEZMLXJSckJmeFAyWW5MNjh0NGt0WkJsbzBmOE9ZUUhHWHJidVFsV2toWmJvM3NVQURUbDl1alJwcTdySkVlQlNoSnZnSjk4UFhrdXJUVzZERmdR?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Legal Defense Fund",
+      "sentAt": "2026-12-19"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmibkfvx3lxtfa5m00zzwz6owgtwwvoutbrwm1iuktaqvztotfldc1rofdmu3rys0h6yktummrhedhpuzazrdznd1dwwfayagwwt2hur2ztqzl",
       "title": "OpenAI Foundation Fellowship 2027: Two-Year Paid AI Fellowship for Software Engineers in 20 Countries",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5M00zZWZ6OWgtWWVOUTBRWm1iUktaQVZtOTFldC1rOFdmU3RYS0h6YktUMmRheDhPUzAzRDZnd1dwWFAyaGwwT2hUR2ZtQzlKdnJGR3lTbmtxaDNibUhSY1VjbjJWemNuSFQ4SEx3?oc=5",
@@ -3920,86 +4000,6 @@
       "section": "ai",
       "source": "Anthropic Research",
       "sentAt": "2026-10-17"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-ecdsa-curve-origins",
-      "title": "Claude reveals ECDSA curve origins",
-      "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "Hacker News:llmspeed-dev",
-      "title": "llmspeed — feel local LLM speed before you buy",
-      "url": "https://llmspeed.dev/",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmia0fvx3lxte5fmhzttdjeeetbyzrytzhyzez0s3d1smjmowjitfdpn3lhug5xvdbvv0e3njhvrfhtmk1bvvfytdvmouswtwi0vuzqq1rotnd",
-      "title": "More Than Half of NY School Districts Don't Have an AI Policy",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fMHZtTDJEeEtBYzRyTzhYZEZ0S3d1SmJMOWJiTFdpN3lhUG5XVDBvV0E3NjhVRFhTMk1BVVFYTDVmOUswTWI0VUZqQ1RoTndxLTBCZ052V1B0eG13S2R2VDdWT3l1TTBUX1Bz?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · New York Focus",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmigwjbvv95cuxqnutkm1fewkpkr2fsu1zpnfo4dw10rddirey3ehjxvvpkmvrtskzgvwsxzk11nhzibhjosvlrujljr0jhshzkvv84z1diluj",
-      "title": "Call For Applications: PIBBSS Winter Fellowship Program 2026–2027 in",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNUtkM1FEWkpkR2FsU1ZpNFo4dW10RDdiREY3eHJXVVpKMVRtSkZGVWsxZk11NHZibHJoSVlRUjlJR0JhSHZKVV84Z1dILUJhWjJrY085MVh2dF96VmRiZ01NR3FxaUdLajd0UXpPWDF3enBTXzlacmo1Sk45eUNIQS14WjFCOXJYYlpCaVZOdUNCUmtyY3d6cjBRaE5wWWxQVS0zZWJfd1BwNk5QVjRHQnh1SEVrWFpJV3BRLUM4T0V2UGpsWXQ0YWhoTDZnbkxmZVRCQU9ydll3X0xoMzRDOFpSb3N6WVhIR19jRnlxbnA2eERsYzZwanczZk95X2V5djNn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · MSME Africa",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmimgfbvv95cuxqmfyxoedybgq3rdmzdufzb2jsrwvbufrpv3rvb2lks1vot2lhac1ubm9sq20yugu5bjdwa1boduc2c0tsztleshvrwhbetlf",
-      "title": "USF Bellini College of Artificial Intelligence, Cybersecurity and Computing hosts inaugural summer research program ahead of fall launch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFYxOEdYbGQ3RDMzdUFZb2JsRWVBUFRPV3Rvb2lkS1VoT2lHaC1ubm9SQ20yUGU5bjdwa1BodUc2c0tSZTlESHVRWHBETlFPVE9YUEkwbkRLUEFyY2NXNlFjWFlyNnpXdTFjZzdnUkEzZGdrR2FscUF1S1NXOGNvemQ1R3FXeWJhdTF0MjNXNGdkbTVLTEsyekhn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · University of South Florida",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmikwfbvv95cuxqc0dty200szdonhlzwwltszdsa3bqtfrzd2vgcjh3xzbucndst1ytvzc1qlaxbzm0dxftrtzltk1vovpuohvscef4auq4z09",
-      "title": "Montana Tech scholarship applications open October 15",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0dtY200SzdoNHlZWWltSzdSa3BQTFRZd2VGcjh3XzBUcndsT1YtVzc1QlAxbzM0dXFtRTZLTk1vOVpUOHVScEF4aUQ4Z09xSmtVZHlub0wyci1QV2dGdTNqRDI1UmJkRWlGQUFZLTQ3cnFGdUMtYk92akN4b0lYZ25ZRFhpdEg0dGVUYnlXdGpPTUE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Montana Tech",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmipwfbvv95cuxovng3dtdxdflky1viwgjanlrmmgpzuwzrvfzry2flufq2z2p4nhjhm1btq0dmyzn0zlliawfwy29mcljfyjm5cghldetvmhi",
-      "title": "NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVng3dTdXdFlkY1VIWGJaNlRMMGpZUWZrVFZrY2FLUFQ2Z2p4NHJHM1BtQ0dmYzN0ZllIaWFwY29mclJFYjM5cGhldEtvMHI4YUlmM21yb3JvZGxFV2hVQ3NnY3VocGg3SzVpSWFVVXFiczlENWQ5UDE5Slgxc3dpQmZ2dE5DS3c0bFJaY0w5V19oTzh3Rk93TkVXTXJBSTh3R2FCMEtidw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · NASA (.gov)",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "github:huggingface/transformers",
-      "title": "huggingface/transformers",
-      "url": "https://github.com/huggingface/transformers",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-an-update-on-independent-evaluators",
-      "title": "Anthropic update on independent evaluators",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-16"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-2026-us-midterms",
-      "title": "Preparing for the 2026 US midterms",
-      "url": "https://www.anthropic.com/news/2026-us-midterms",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-16"
     }
   ]
 }
