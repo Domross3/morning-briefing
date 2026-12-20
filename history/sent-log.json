@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmib0fvx3lxte5lr3djnkzszenqevzhszhjrnrfnkjrvkv1rwd6y05yr1phm0szmffjmjvjwl8ztju5njzcv3j3zhfjcxd6ckhnte01vmu3vez",
+      "title": "Heilbronn AI Fellowships 2026–2027: DAAD Research Fellowship in Germany for International AI Researchers",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LR3dJNkZsZENQeVZhSzhjRnRFNkJRVkV1RWd6Y05YR1pHM0szMFFjMjVJWl8zTjU5NjZCV3J3ZHFjcXd6ckhnTE01VmU3VEZTUXZwdnJzMDlhTVRQSDVWcFR4SlFwa0ExZjlxV3cxSQ?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "key": "github:1jehuang/jcode",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "key": "Hacker News:www-nytimes-com-2026-12-18-climate-colossal-biosciences-deextinction-dire-wolf-html",
+      "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really Happened",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmijwfbvv95cuxodndxzkg0bvpxtmpdudh4bk5ws2tyt1llrtbilxzzwve3mdjhm0xteurhq1fame8zymdnn1jld0gxqkrzyzbscnu1njfat2j",
+      "title": "US House Democrats unveil AI Bill of Rights for 120th Congress",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · IAPP",
+      "sentAt": "2026-12-20"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmib0fvx3lxte1ivjradmtlbhvxd1fpndmyvjr4b2sxnnvumupzludwoxhfbxfsqklycxi1cxhxs3pqq3psoe9uwun4wem5stvus1powmfbeer",
       "title": "Apply Now for the 2027 Public Voices Fellowship | Fully Funded Global Fellowship",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iVjRadmtLbHVXd1FpNDMyVjR4b2sxNnVUMUpzLUdwOXhfbXFSQklYcXI1cXhXS3pQQ3psOE9uWUN4WEM5STVuS1poWmFBeERGeHhYSjBiTDU2RG9kTFVfNVFjZVo1aV92ZWtrZjBCMA?oc=5",
@@ -3951,54 +3999,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2hud3BHd0w2UDRHT1VjOGFKN2d3dWFHa0FzbHhoN3NlWTVIZVNMdWMxR2RyOFluX0pubzlLTmM3VS01QjYtQzJUd2RBdy1ZTklUTkNTRG9LTGZoVS1kSDBSYkNvQ3BjblJFR0E5R2NnWHdrUXFQUTFkLWdJOHRzbnk5Y3RGVHBRMzZoYzF2TXExODV6OFdKZmQzYl9SYTFTaGZjTjlrTll0T3kwRlE?oc=5",
       "section": "opportunities",
       "source": "Opportunity · Völkerrechtsblog",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte1tmtdcs2p1nvn2enhuek9vrvhoxzrhaewyvejfbw9hrdlwrtdjbfhulw9latbhzzn2z3davzv5ulzvy0twbfjvnne1c2zcmgv",
-      "title": "Ember Fellowship 2027: Two-Year Programme for Emerging Leaders",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMTdCS2p1NVN2enhuek9vRVhoXzRhaEwyVEJfbW9HRDlWRTdjbFhuLW9laTBhZzN2Z3daVzV5UlZVY0twbFJvNnE1c2ZCMGVZbWI0ME9jNUlNUFUyRndQMi1aTGF2cGNkN1hDclkyYlBIWTNpZ0E?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Global South Opportunities",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmipafbvv95cuxqac1szwlrn3looc1vaw4ynwprqxhlc3pcz3vxbzj0n0hxqk1sq1ficzviqmzirvmxd21rx3ljv0jjvkrqm1lpou9xnkhdb1p",
-      "title": "Google's EMEA energy team hiring for range of new positions",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaC1sZWlRN3loOC1vaW4yNWprQXhLc3pCZ3VXbzJ0N0hxQk1SQ1FiczVIQmZiRVMxd21RX3ljV0JJVkRqM1lPOU9XNkhDb1pHX3lFQ1VOZDFXdm94VHozZWt4VnpxbUpVSjVwY2xWX1B4TDd3ZDR1dUlUT1pkNHl4a2JCbk1Mb24yQV9id3NBM0VaOHM4akJ4a25OU2UxSGxrU0hTNA?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Data Center Dynamics",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmipwfbvv95cuxpnlj4dk04dfbyxy1lwhbln0vhbdhrbhdsvvgtcevay0vpvgp6mhdwa05awfnqsms4cjhxme93chphckvhukutunewrurhv2z",
-      "title": "AWS, Anthropic race to deploy army of specialized engineers key to proving AI spending will pay off",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlJ4dk04dFByXy1LWHBlN0VhbDhRbHdsVVgtcEVaY0VpVGp6MHdwa05aWFNqSms4cjhXME93cHpHckVHUkUtUnEwRURHV2ZtUHI3QkVpVWNyajltYzFONHNmQmJ5b1poRjZKQlFTcVFYWGFud2I5akwxQURhcEdFMHYwN0htSFFqMFgxY1Byc3UyakFKR1ZQRF8tbWFHZlRsTWVscTdWRdIBpwFBVV95cUxPNlJ4dk04dFByXy1LWHBlN0VhbDhRbHdsVVgtcEVaY0VpVGp6MHdwa05aWFNqSms4cjhXME93cHpHckVHUkUtUnEwRURHV2ZtUHI3QkVpVWNyajltYzFONHNmQmJ5b1poRjZKQlFTcVFYWGFud2I5akwxQURhcEdFMHYwN0htSFFqMFgxY1Byc3UyakFKR1ZQRF8tbWFHZlRsTWVscTdWRQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · CNBC",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmirgfbvv95cuxoohbzdhbxbfdvzfv5mee1m3vsyuhubtfaes1tbjfly21im2fzsgluoefianzvvwvicudlneitaexqmu1lztfnnmmxswnzrv9",
-      "title": "Scholarship Brunch Highlights Different Journeys, Shared Opportunities",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBzdHBXbFdvZFV5MEE1M3VsYUhUbTFaeS1TbjFlY21iM2FZSGluOEFIanZVVWVicUdLNEItaExQMU1LZTFNNmMxSWNZRV9HV3Ric2xDdDFYTlZWaE1XUkM0QlNvRGhZN3ZwSllZYXRIZ0FtaHhvMHhvaEQ4Q2lZT1g5LVJ1dXhtaTJaTklTV2p3blBPdkZyakZlV1hIRjBLa1FJbTRIbzdiY01jY0E?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Georgia Tech News Center",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "github:stablyai/orca",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-17"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-designing-efficient-quantum-circuits",
-      "title": "Designing more efficient quantum circuits with Claude",
-      "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
-      "section": "ai",
-      "source": "Anthropic Research",
       "sentAt": "2026-10-17"
     }
   ]
