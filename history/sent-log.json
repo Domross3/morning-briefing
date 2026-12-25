@@ -2,6 +2,70 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmijgfbvv95cuxptzffedhgdguws0luvlrymthqvfliru9bzk1nrlfmty1ly3e3avhnvhk3owvjmxzqnvvuuk12zmrdujzfuvlomwdmvjdrnk1",
+      "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTzFfeDhGdGUwS0luVlRyMThqVFliRU9BZk1NRlFMTy1lY3E3aVhNVHk3OWVJMXZqNVVuUk12ZmRDUjZFUVlOMWdmVjdRNk1pSWVuX0duNFFNSzRHRGt3QVhZaFJWV244aVN5bjZnNTh1TG4xTkdXNE5XT1gtUkZXS1dNQ3JiWnpwRUV0Ty1n?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · DroneXL",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmiwafbvv95cuxpaezzofvzadvodkr1q1rpdffvsghlr3zfnw9hum9wz2itnffid0jwuepsshzrdgn4lxqyng1qbe91qwlrxzdsawozttuzqmh",
+      "title": "Lance Scholarship opens doors for Montana Tech computer science student; applications open",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEZZOFVzaDVOdkR1Q1RpdFFvSGhlR3ZFNW9HUm9wZ2ItNFFid0JwUEpsSHZRdGN4LXQyNG1qbE91QWlrXzdsaWozTTUzQmhKOHVweVFZSnJGV1pLN0RNY2N4T2tjTGRrMVY2YTI0X3NvbTM4cXlDYUZYeE1DNGhlRU12dHNzLWlnMmQta1Z1Q0JDOEYxY0F4cThndDRFQ2xScXBNR0x5c0dzbVZRQzR5MG0tZHlsSkpSZ05TVzFubkg?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · NBC Montana",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmidefvx3lxte15bdbyq1kyodytcvdjevngyxctb09ys0mxbfh4emnicfbzs3jbn1ljv0hrvvpvyjdonjj6dknoluk1sxnzszjrywnhr1hsu3d",
+      "title": "AI Governance Taskforce Spring 2027 Fellowship: Applications Open for Global Professionals",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15bDBYQ1kyODYtcVdjeVNGYXctb09yS0MxbFh4emNicFBZS3JBN1ljV0hrVVpvYjdoNjJ6dkNOLUk1SXNzSzJRYWNHR1hsU3dfMzMtbTBIdnJIRUFRTjgzdGZIMmYwQUFWRVN6RGEycEkyZVRL?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "github:Panniantong/Agent-Reach",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "Hacker News:pixelart-studio",
+      "title": "pixelart.studio",
+      "url": "https://pixelart.studio/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiwwfbvv95cuxob1rlsf9fqkrsueq3exjfltrpsxhcwezxq2rxrddubflfylf2zgy2a29keediukqwymswvzrorfhgslhwdetrltdsngtiqwv",
+      "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Inside Privacy",
+      "sentAt": "2026-12-25"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte9nnmpirektwtjutjvzr0xcb0w3odromfrjnnazyzvgako4edi5ee5iy3zlyvbjr2xzbl9gtxppofdusxhandfgohrmzu1mbuz",
       "title": "Apply for the Fully Remote Research PRISM AI Safety Research Fellowship 2026-2027",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNmpIREktWTJUTjVZR0xCb0w3ODROMFRJNnAzYzVGako4eDI5eE5iY3ZLYVBjR2xzbl9GTXpPOFdUSXhaNDFGOHRmZU1MbUZ1cTZEQXAyTGtaTF9oZFZ5MGZDck1faUxhTXVaMmZnU04wdUNmNlE?oc=5",
@@ -3936,70 +4000,6 @@
       "section": "ai",
       "source": "Anthropic News",
       "sentAt": "2026-10-23"
-    },
-    {
-      "key": "Hacker News:github-com-openssl-openssl-releases-tag-openssl-4-1-0",
-      "title": "Release OpenSSL 4.1.0 · openssl/openssl",
-      "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbminafbvv95cuxqenvtclc0yunut3pwogdevjhrc1c2vffos1pyv0nob2vvmmztsemtvtfmzu5veetvwwg4bkwzvddpnehlekvvtwfkxzfssmt",
-      "title": "The EU AI Act Mandates AI Incident Reporting—If We’re Lucky",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenVtclc0YUNuT3pwOGdEVjhrc1c2VFFoS1pyV0Nob2VVMmZtSEMtVTFmZU5veEtVWWg4bkwzVDdpNEhlekVVTWFKXzFSSmtkVUU4enE0elBacXRXWTFQdy0xWTc2V3NYUVkwQzktYno1WjFrajlicUdYN0ZJSlZldUZFOHNfbmRYdnA5SnZkdzJsc1NndXVEQTU2Qm8?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · Lawfare",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiqgfbvv95cuxnwxczcnvzuvlkctjirnfqsu1zctnhs19dm1u1efjuythzm1pkcm5cdgdmqw9jbvbva0fqym41mdzhyknqlwjpr25ranllr2g",
-      "title": "Applications open for Research Fellowship Program in Kuwait - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXczcnVzUVlKcTJIRnFQSU1ZcTNhS19DM1U1eFJuYThzM1pkcm5CdGdmQW9jbVBva0FqYm41MDZHYkNqLWJPR25ranllR2gzM0Q4SEVBWWxPMzk0NW4zS2ljcF9nQUFNX2tHcEV6RDBwVGw4RUlOV2JtOThraE1nTm1ReVFkUGkzS0hLWDQ4dzBrOUY4cC14QmlqaGdsM2wyclFDeUxpWW9QZ9IBqgFBVV95cUxNWXczcnVzUVlKcTJIRnFQSU1ZcTNhS19DM1U1eFJuYThzM1pkcm5CdGdmQW9jbVBva0FqYm41MDZHYkNqLWJPR25ranllR2gzM0Q4SEVBWWxPMzk0NW4zS2ljcF9nQUFNX2tHcEV6RDBwVGw4RUlOV2JtOThraE1nTm1ReVFkUGkzS0hLWDQ4dzBrOUY4cC14QmlqaGdsM2wyclFDeUxpWW9QZw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · fundsforNGOs - Grants and Resources for Sustainability",
-      "sentAt": "2026-10-22"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmickfvx3lxte9erkqtu0x2t29xwuc2ltvcvmxhmthuaxhqwe55akm2r3rowklzdvzkvdd0vnettmpzzmpnd2lvmddaekvoc2i5wxiylwvtawr",
-      "title": "Anthropic Conceptual Reasoning Fellowship 2027: Earn Up to $167,000 for a Four-Month AI Research Fellowship",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ERkQtU0x2T29XWUc2LTVCVmxhMThuaXhqWE55akM2R3RoWklZdVZKVDd0VnEtTmpzZmpNd2lvMDdaekVoc2I5WXIyLWVtaWRyT3dBcEh1UGs2cHJ2b2U3cFpRVEh3WFlucU53cy0talBndw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Global South Opportunities",
-      "sentAt": "2026-10-22"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmifefvx3lxtfbeew1rv0zisfjdy1b5s3nxys1lahrqdvbiy1bmzxaxdnjrbk53dudreunjyw9czxq3r2xfs18wzenobwppwjhpdvixv255y0p",
-      "title": "Xsolla GDC 2027 Scholarship: 75 Developers, Nov 30 Deadline",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeW1rV0ZiSFJDY1B5S3NxYS1LaHRQdVBiY1BmZXAxdnJrbk53dUdreUNjYW9CZXQ3R2xfS18wZENObWpPWjhPdVIxV255Y0pqNVZ2YWY1enJIRzFuOFY3MVVMb0p3LTd1M2huM1BINDR6OEd5TWpwOVJWUXU?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · https://tech-insider.org/",
-      "sentAt": "2026-10-22"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmi6afbvv95cuxqsxd0bdjksde1nxozty1wawjwrhvethqzvnrxr3nybwvvc01sazhir1rvy3prsur2dk9iouxxzlu0ce43oudjowfyrg1wx1d",
-      "title": "The HP-UCL IOE Fellowship in AI in Education - global executive leadership programme for senior education leaders (Funded)",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSXd0bDJkSDE1NXozTy1waWJWRHVETHQzVnRxR3NybWVvc01SazhIR1RvY3prSUR2dk9IOUxxZlU0cE43OUdJOWFyRG1wX1dia1RaM0l4QmU5YURPRjRXR0llVVJISUdBa01kYUhpNGhCaW5maFg3N19FQWpTZ3VsQjdWaDNMaUZpVmlabUdyYjNRYnQ3d055WEVvTkoza21IYUxRcnJ6MTV2VEJqN3BZOWJzNV9ybWZBR3Ztb1JmZUpqdVZSN2E1UkVuUS1EQVVSTUd6dkFHZVdxbGJieUJscnZHbG52ZW9w?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Opportunities For Africans",
-      "sentAt": "2026-10-22"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmigwfbvv95cuxoltq0wxlnee11tdllb2e0rlfmy3nlbmo3uxbiwndfnglodettaulqb1lhbzbvtfz4q1hgy0r1t0hcau9nc25kdeh4mfjhv1r",
-      "title": "Art Students League Seeks the Next Generation of Public Artists",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTQ0WXlneE11TDllb2E0RlFMY3Nlbmo3UXBiWndfNGlodEttaUlqb1lHbzBvTFZ4Q1hGY0R1T0hCaU9nc25kdEh4MFJhV1RkeE9YNTlpX3YxWDFlSGt0TS1EN1hGdkItMHA0eXctM21KOXNTMldVcTFqeS1xNmpIbVhKQQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Artnet News",
-      "sentAt": "2026-10-22"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmickfvx3lxte95vldfq0txotnvy2d3nzbuzepfwe1naflqdlu2bdlly2y5netles1ouezru3vqzunjm2jys2tkq0dfdkdyumrstzffduxqcu5",
-      "title": "The Agentic Revolution",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95VldfQ0tXOTNVY2d3NzBuZEpfWE1NaFlQdlU2bDllY2Y5NEtLeS1oUEZrU3VqZUNJM2JYS2tkQ0dfdkdyUmRsTzFFdUxQcU5mUUJFcXFHZ2VYR0JGbTA3UWRPOUpoNTBQNm1lN21JMGxEQQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Mexico Business News",
-      "sentAt": "2026-10-22"
     }
   ]
 }
