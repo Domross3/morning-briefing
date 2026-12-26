@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmioafbvv95cuxoauhmekc2m3pyovvccvdqukgwd05jec14ajjxtex0bhqyrtvgvmxoekd2egxsb2ztyzeza2vjzg11a0rrctvpzk9sbtdtqtn",
+      "title": "Applications now open for the PRISM AI Safety Research Fellowship",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUhMekc2M3pYOVVCcVdQUkgwd05JeC14ajJXTEx0bHQyRTVGVmxOekd2eGxSb2ZtYzEza2VJZG11a0RRcTVPZk9SbTdtQTNtTTNTVnFMU0lZOVdaN21aNmNQblNmZ2dDNDZtSjQtV1dSMW01T2ZyWG44U0dnUGdjWWstNjhTcWlvMlV4R3BUTWpSYTFhOUxiVnpvUElIcWlE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · HapaKenya -",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmid0fvx3lxte9jddj4rxvrdhnkseywmeneuxbjr0n5yxj6surhmxlplvlobhdly1fhr29lmzi1atjfuwzzrndlu3pjaeliu0qyquo0otltr0d",
+      "title": "Apply for the Hertie School Data for Good Scholarship 2027: Fully Funded Master's in Data Science and AI for Public Policy in Germany",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdDJ4RXVrdHNKSEYwMENEUXBJR0N5YXJ6SURhMXlPLVlobHdlY1FHR29lMzI1aTJFUWZzRndlU3pJaElIU0QyQUo0OTltR0dxVHJIQ1l5QUtBTzlRdk1tMUYwOXpLRTR2Rm9FVENPX3hhb2RiLVQ0?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "key": "github:opendatalab/MinerU",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "key": "OpenAI Research:openai-com-index-voyager",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "section": "ai",
+      "source": "OpenAI Research",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmifkfvx3lxte5wqtzultrhvhhyetfmlurja0jynhpfuecwnug3u2zrcfkxavj0zjn2emn3r3vtc2xwt1czmex0qmt1elduse1kwujawgffaza",
+      "title": "Sound AI Policy Requires More Than Crisis Management",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQTZuLTRHVHhYeTFmLURja0JYNHpFUEcwNUg3U2ZrcFkxaVJ0ZjN2emN3R3VTc2xwT1czMEx0Qmt1elduSE1KWUJaWGFFazA5WlhkUUVLVnpnYUxJRk1veHFBVEhjNlI4eXpSNVBueGRtWS16RFVQX3hiZGFEdw?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Cato Institute",
+      "sentAt": "2026-12-26"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmijgfbvv95cuxptzffedhgdguws0luvlrymthqvfliru9bzk1nrlfmty1ly3e3avhnvhk3owvjmxzqnvvuuk12zmrdujzfuvlomwdmvjdrnk1",
       "title": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTzFfeDhGdGUwS0luVlRyMThqVFliRU9BZk1NRlFMTy1lY3E3aVhNVHk3OWVJMXZqNVVuUk12ZmRDUjZFUVlOMWdmVjdRNk1pSWVuX0duNFFNSzRHRGt3QVhZaFJWV244aVN5bjZnNTh1TG4xTkdXNE5XT1gtUkZXS1dNQ3JiWnpwRUV0Ty1n?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "legislation",
       "source": "AI Policy · FedScoop",
       "sentAt": "2026-10-24"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmingfbvv95cuxorghirdlomtnxsxvnqk5hqzvvbgzjz2k0q1vdq1rncmdov0wtchotogzlbkt2neducmfsaetsv2zusghkq2d1qwvhekvbsfb",
-      "title": "AI and National Security Convergence Fellowship 2026-2027",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGhIRDloMTNXSXVNQk5HQzVvbGZJZ2k0Q1VDQ1RncmdoV0wtcHotOGZlbkt2NEdUcmFSaEtSV2ZUSGhkQ2d1QWVHekVBSFBwYUQyRTJxRnZYSldudFczc3FkdWZKZmR5STJYT245akRVaTFUWnFibzhWYnZNZnZ6eXJ0V0Zfc0NHNzFqWTltZmIyTHp4TzFGVGpiYXdaQQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Opportunity Desk",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmioafbvv95cuxqelztwfzkc3humglhqtfgsc1jsjzvnwpwmg5fazliexjqsfgwemdrbkc3atzhbvjhdhhfmk9nsgvvys1ztwv5mjd2zglyq01",
-      "title": "Low Income Housing Energy Assistance Program now open for enrollment",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQelZtWFZkc3huMGlHQTFGSC1JSjZVNWpWMG5fazlieXJqSFgwemdrbkc3aTZhbVJhdHhFMk9nSGVVYS1ZTWV5Mjd2ZGlYQ01XSTIzSDk1MllnM0gtYVlkZkNFNndjYkNoVFBfN090YlBJREpsdW1YRjN1Zjh1cER5N3NTRHhNNnlRSENJLXA2VVJ2a2ZiOFhDZ2dLUi1HaWh10gG0AUFVX3lxTE1PektPdEtNUDJUZ2VFQVM0Qll1QnM4NWdyekJ5QW1qckJfQXFBamh2ZlUzclpPdzFiNHYzRDEyMnFaMWhkUzFlR0o0T3RiT2hCMUdKcEZRMDRTVkZhcHdXMkZGT29YR2RVTFA3X2diRVQtZjhoSWxITl9IeDY2anMzVVF4S01RcmctbHVLNXZfSmhwY2VNZmFSTXZyM2VFaWVVWTk2d3J0TWZtb1dwY1V3bTFFeA?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · WVIR",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmixafbvv95cuxplutuznptcktky19xnzbkdwjtb2ddavhqekfgtdh1ou5jrkxku2fnu0hktgzucdgtcffjtvhzdjjkdzdnuvhnvkdrnur3dxa",
-      "title": "Forward Deployed Engineers: India's Next Big Tech Export Role",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUtuZnptcktKY19xNzBkdWJtb2dDaVhQekFGTDh1OU5JRkxkU2FnU0hkTGZucDgtcFFjTVhZdjJkdzdnUVhnVkdRNUR3dXAxdDMyVl9NYzYtV28taF9DZzJmSDlwcTFWbnU3Z0JsbktmMms0azNTcUdmSTBmQWY2WGNjWHZOTGhTTVo5LWtCRWh5WFZzWWVZbmxSZ0h5MUQ5MUQxTTZFOXBTUE05YUFZZHkwYkNtVkdqcjd3a1d5bUxVdXlM?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Nasscom",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "github:Graphify-Labs/graphify",
-      "title": "Graphify-Labs/graphify",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "section": "github",
-      "source": "GitHub",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-research-formal-verification",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "url": "https://www.anthropic.com/research/formal-verification",
-      "section": "ai",
-      "source": "Anthropic Research",
-      "sentAt": "2026-10-23"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-donating-agent-skills-to-the-agentic-ai-foundation",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-23"
     }
   ]
 }
