@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmizafbvv95cuxonzjmnjiwoun0dedxzi1edwxmd0wzsktits1lynb0ewvuytvrnu94vzhgcxnkclbmvfpyrzrqcxjbs3k2alqxcvpltg14wnv",
+      "title": "👔 Sunnyvale Executive & TPM Roles with Multiple $130K+ Salaries",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzJMNjIwOUN0dEdxZi1EdWxMd0wzSktITS1LYnB0eWVuYTVRNU94VzhGcXNkclBMVFpYRzRqcXJBS3k2alQxcVpLTG14WnVoVm5lcEdTMDNDa0lZQW9RRmFFNi0xR2RTcVpRd3B5VjdqeHZRRkxISnB1V0JjWURTeXdWTVFfbGlYRWFvWG8wMFR1QW0wUmcxOE9tVWZ2TXVaMkx1a0F4Zm5ldkZEaFBTcG9SQTZLYmhRNF9aMkFhYWJkT080QVBSTE9lVWs?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · NewsBreak: Local News & Alerts",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmi1afbvv95cuxnnxb1ri1ty1bqn2psvhl4v1cwn0e1c3rzrwlut2f1ckvlcur1d2xymgjgnultrgfra3zswtgtcwvwwhd0uzv2vlytte5hou9",
+      "title": "👔 Kirkland WA Exec & Product Leadership Roles with $190K+ Pay (Multiple)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXB1Ri1TY1BqN2pSVHl4V1cwN0E1c3RzRWluT2F1ckVLcUR1d2xyMGJGNUlTRGFRa3ZSWTgtcWVwWHd0UzV2VlYtTE5hOU9kdDg4Ri1PVHk5U2pIallVX0Y2OTBqRUFOQ3dNLW5yeWxlRUJjTmVoVV9pT0tOcm1sVzBzLWQzUVBvdnBYa01GcnlpMU84MWVBQkQ1WmRva2ljNFJTMDRrcndENFMxY3pCUTk5bGpaZTdnT2JGaXJaRmtLenllLVAtbmxWM3czaTcwNDlYRw?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · NewsBreak: Local News & Alerts",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmijgfbvv95cuxnnw1xbjmxag1puwvlajf3tguwrtnobvgwyvzhzkvfuevkufbqwhrjef9stfvznglwumfkau5uwnq1rmxorfrtswhxel9vduf",
+      "title": "Farmers market program to help low-income Alabama seniors purchase local produce",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNW1xbjMxaG1PUWVlajF3TGUwRTNObVgwYVZHZkVfUEVkUFBQWHRjeF9sTFVZNGlwUmFkaU5uWnQ1RmxoRFRtSWhXel9vdUFqZWRONFVUQV9IY2tDVk5kdlFyQ01SU0xqOTdaOU5fQWtMaG8yUl9WUk9SUVBoS0d2cks5S2VlblRtaFg0dDdB?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Yahoo",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "key": "github:Graphify-Labs/graphify",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "section": "github",
+      "source": "GitHub",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-28"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmisajbvv95cuxosxjzeva3yzk0akxsa0jkufbicgo1qwvozm42shjkafzfqlfnehf3wwlpblmzetgtbe1fy1jxbvlkckf4ehfnm1dkrvu3u00",
       "title": "Oxford AI ethics visiting fellowship 2027-28: Free stay for up to nine weeks, airfare and £500 allowance for researchers, apply by January 25",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOSXJzeVA3Yzk0akxSa0JkUFBIcGo1QWVOZm42SHJKaFZfQlFNeHF3WWlpblMzeTgtbE1fY1JXbVlKckF4eHFNM1dkRVU3U00tZWNiQWZwRk14NUZMX01TaXNELTBfOXlRUmZZYVFSTXd3WS1fV3dreGVaalhyV3l4c3pxbEN5ZEJoSWxBNlQ2TnlmT0YtdVdIRFlpeXQyT2NNZ2pLR0FKMG56OWZ2LVJCYUFPbExlSnduQlFpZHp1b21YYUo4SFVtcXpTN1J6ckVnOWk4NXVUWlZpNVZneVFRYXBUZ1BKTXBtMWNYZEQzbXZCNnhzQ2ZkMFFhRnRyZEE3QkhJUUtOci01eDRWdXZpakE4N1JVOEgyRVlyNWFmS0dCdDhodFdsMS1EWDBtSFFu0gG2AkFVX3lxTE5NMU5reER4WDZXZk15WWNqYXlTTFp2dWp6TWJURDBZUHhocWNSZWxHUWd4M3VLbEN3ZHhFZmVPRjRnbWNZWlNTZFoxTmkyZDVKV1Z6dDRzdjhSaHM4YmhzRE0yMUZvZzJ1VjlNMExkZTA3bFRab01odWo5dFJVTkxtTEZtZlVSZGZSa0ZxVExGVkw3ZVhZMzF6MzNpcV9XUzVMV3dKV3kzcG50R3pxV0J2YWRQS3VQQ1N0OEtBWXFvNHlOMEQ3bWU3bmVBWXIzSzJOQmQxVU13QXRDSWVjZWdZdkJJN2VaWEJBWGJKWUQyYlQ4MWFqOGwydDZtM3ZzX3I5RjZ1VDQzdTlUM2JRQTRhTzM1ck84SDg2X2xiRzVRckZleFdVVjhtNUtRcjUwZG5NbkRZYUE?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "legislation",
       "source": "AI Policy · Databricks",
       "sentAt": "2026-10-26"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte8tm2fnczvirlyyuwhtsmxhtwnmwdrdtg1nvexjotrmndq0du1nzm5vtmdnvnlsu21vcwsxcxvnavy2zjrux00xt1hlmuhwvdd",
-      "title": "Eric Bleumink Fellowship 2027–2028: Fully Funded Master’s Scholarship at the University of Groningen, Netherlands",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tM2FnczViRlYyUWhtSmxhTWNmWDRDTG1nVExJOTRmNDQ0dU1NZm5vTmdnVnlsU21vcWsxcXVNaVY2ZjRuX00xT1hLMUhwVDdsVnMtVmFBZlRGQ3lMLU9ncjNxekVfbnBsd29QN3M1eWtZRFJRS2c?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Global South Opportunities",
-      "sentAt": "2026-10-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbminwfbvv95cuxpamrrythpnzu0anh0dvgymjnpvlrgsfr5nlzubjjleuxnedm1svlrzmhsywtymmewsef4tv9trkwxr0tqavd6ajnwaeppqut",
-      "title": "NJ home energy assistance program accepting applications for 2026-27 season",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamRrYThPNzU0anh0dVgyMjNPVlRGSFR5NlZubjJLeUxneDM1SVlRZmhsYWtyMmEwSEF4TV9tRkwxR0tQaVd6ajNWaEpPQUtfREZlOUpHYWp4c3hhX1J3bncxQW1PZXJjVFZ3aEZNc0Q1c0thVVJMLTRQbVlNZ0dvd2ZGcElUVjJSeGVQclV6REMyRnhzVXZ3czVxYnY2MVU?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · WRNJ Radio",
-      "sentAt": "2026-10-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmilgfbvv95cuxozvhgqzncazhtaxdzvfvyxzhlazrpq3k3qtlgnw81aw52ekzzmtq1r1y2amdpvzkyr0jhrgtkvutrs3zkuta5b1z6zgoyzlb",
-      "title": "Student Abstract and Poster Program: Call for Proposals - The Association for the Advancement of Artificial Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVhGQzNCazhTaXdzVFVyXzhlazRpQ3k3QTlGNW81aW52ekZzMTQ1R1Y2amdpVzkyR0JHRGtkVUtRS3ZkUTA5b1Z6ZGoyZlBta2VYeVlUWEdSVFUzOE41YmRNWUpjQ0V0TjFnQU1kRXNhWDJUMzJWRmxGaHRLU20zOE4zUVBvUnBWeDlsd3M2UENhanZPQkE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · The Association for the Advancement of Artificial Intelligence",
-      "sentAt": "2026-10-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmipgfbvv95cuxnevzxzlbyb1bpseitqxm2ujnidgnhou9vwtdocfdawwzdc1otzexzm1febmz0dxbmzk5lbhv5ltvdulzhcnhnt3bjv0jhb1v",
-      "title": "CADET SUMMER RESEARCH PROGRAM 2026 PREPARES CADETS FOR FUTURE MISSIONS",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeVZxZlByb1BPSEItQXM2UjNidGNhOU9vWTdocFdaWWZDc1otZExzM1FEbmZ0dXBMZk5lbHV5LTVDUlZhcnhnT3BjV0JHb1VvajdhWFMxeFdqU1JrS0hFeXNmQThjbUhGLWU2ZTlRRk9sOUJWWElTMGkySWtCVVpIWW5nVW1SbXJkS3dDWVp0cm41bmxidnAtdXliekVkbi1iLUZUaWNR?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · DVIDS",
-      "sentAt": "2026-10-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiqwfbvv95cuxosgfsvuryn0s1blrwwhb6qk95ws1ennc3rxuyru5hdgzvrzdvc0fyqnpoeldsru9kqxoyovh2ngvusje2ewtox1nlvkgylwr",
-      "title": "Rivian Says Commercial Van Roadmap ‘Just Getting Started’ in Hiring Push",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFSVURyN0s1blRWWHB6Qk95WS1ENnc3RXUyRU5hdGZVRzdvc0FyQnpOeldSRU9KQXoyOVh2NGVUSjE2eWtOX1NlVkgyLWRoejBma1dKbUZzazRCMmNsNXczVWZqTUI1NkN1MDFualZPeURKUEJXbk9lTlJ2ekFVRUhUd3EwTEdaMjBNX1lTZUI1V0V5WDkxS0tuUEdYQldTZWtSTk1GUnBUOFE?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Electric Vehicles",
-      "sentAt": "2026-10-25"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte9kewjgbhh6nkczwxb2vdexsfpwrmjsanftclaweuvpy1ftdtjuuk1prl9ebxzxovdorfk3tevrm1ctwk0yrldtv3pzs0xozk1",
-      "title": "Amazon exec says finding the right FDE talent is challenging: 'These are unicorns'",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KeWJGbHh6NkczWXB2VDExSFpWRmJSanFtclAweUVPY1FtdTJuUk1PRl9EbXZXOVdORFk3TEVRM1ctWk0yRldtV3pzS0xOZk1tU2Jqd2tMY0JyTVhGcTdJSFBoR3Zha3U1VE81bXB3LUxySE0xcGc?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Business Insider",
-      "sentAt": "2026-10-25"
     }
   ]
 }
