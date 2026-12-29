@@ -2,6 +2,62 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmirgfbvv95cuxqn2hud3bhd0w2udrht1vjogfkn2d3dwfha0fzbhhon3nlwtvizvnmdwmxr2ryoflux0pubzlltmm3vs01qjytqzjud2rbdy1",
+      "title": "Call for Contributions: GenAI and the Future of (International) Legal Scholarship",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2hud3BHd0w2UDRHT1VjOGFKN2d3dWFHa0FzbHhoN3NlWTVIZVNMdWMxR2RyOFluX0pubzlLTmM3VS01QjYtQzJUd2RBdy1ZTklUTkNTRG9LTGZoVS1kSDBSYkNvQ3BjblJFR0E5R2NnWHdrUXFQUTFkLWdJOHRzbnk5Y3RGVHBRMzZoYzF2TXExODV6OFdKZmQzYl9SYTFTaGZjTjlrTll0T3kwRlE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Völkerrechtsblog",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmioafbvv95cuxqelztwfzkc3humglhqtfgsc1jsjzvnwpwmg5fazliexjqsfgwemdrbkc3atzhbvjhdhhfmk9nsgvvys1ztwv5mjd2zglyq01",
+      "title": "Low Income Housing Energy Assistance Program now open for enrollment",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQelZtWFZkc3huMGlHQTFGSC1JSjZVNWpWMG5fazlieXJqSFgwemdrbkc3aTZhbVJhdHhFMk9nSGVVYS1ZTWV5Mjd2ZGlYQ01XSTIzSDk1MllnM0gtYVlkZkNFNndjYkNoVFBfN090YlBJREpsdW1YRjN1Zjh1cER5N3NTRHhNNnlRSENJLXA2VVJ2a2ZiOFhDZ2dLUi1HaWh10gG0AUFVX3lxTE1PektPdEtNUDJUZ2VFQVM0Qll1QnM4NWdyekJ5QW1qckJfQXFBamh2ZlUzclpPdzFiNHYzRDEyMnFaMWhkUzFlR0o0T3RiT2hCMUdKcEZRMDRTVkZhcHdXMkZGT29YR2RVTFA3X2diRVQtZjhoSWxITl9IeDY2anMzVVF4S01RcmctbHVLNXZfSmhwY2VNZmFSTXZyM2VFaWVVWTk2d3J0TWZtb1dwY1V3bTFFeA?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · WVIR",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmi1afbvv95cuxoc0dwcelwunpgrl92q05ln1zrufjtwudqujhxym9kdgtrsvbyy0nvdllevvdhtnztvfz5ohprq3vxse5ruzdeyxlvmtbmq0i",
+      "title": "👔 Jersey City Executive & Management Roles with Multiple Openings",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0dWcElWUnpGRl92Q05lN1ZrUFJTWUdqUjhXYm9KdGtrSVByY0NVdllEVVdHTnZTVFZ5OHpRQ3VXSE5RUzdEYXlVMTBMQ0IwOHFXbXFoUl9faHFCNEZZa3Y0anVRanVncG9NUHQ2NTR6STFYVjNJQTNIZUxSeDdlMjlMMDFjeWduSjVmcWktR1J6T0VSU05LTDZzWTYyNWVObk0tUDROSHRvYlFjZUZaUThBT0N1RVhVMXpJd3RvalVGSGR1QjBZQW5CWWhIQUhXZzZHcw?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · NewsBreak: Local News & Alerts",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "github:0x0funky/agent-sprite-forge",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-44940",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "url": "https://huggingface.co/papers/2612.44940",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-29"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbmiogjbvv95cuxosjlfqxa0c0xmzk9zouz1q0rms2tcv2jpweyttuv4r1rzwvjvu01wovnevvrhqnlpnhy1zmvxmklcadk1dlhht1z5d2r3sjd",
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · Consumer Finance Monitor",
+      "sentAt": "2026-12-29"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmizafbvv95cuxonzjmnjiwoun0dedxzi1edwxmd0wzsktits1lynb0ewvuytvrnu94vzhgcxnkclbmvfpyrzrqcxjbs3k2alqxcvpltg14wnv",
       "title": "👔 Sunnyvale Executive & TPM Roles with Multiple $130K+ Salaries",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzJMNjIwOUN0dEdxZi1EdWxMd0wzSktITS1LYnB0eWVuYTVRNU94VzhGcXNkclBMVFpYRzRqcXJBS3k2alQxcVpLTG14WnVoVm5lcEdTMDNDa0lZQW9RRmFFNi0xR2RTcVpRd3B5VjdqeHZRRkxISnB1V0JjWURTeXdWTVFfbGlYRWFvWG8wMFR1QW0wUmcxOE9tVWZ2TXVaMkx1a0F4Zm5ldkZEaFBTcG9SQTZLYmhRNF9aMkFhYWJkT080QVBSTE9lVWs?oc=5",
@@ -3943,62 +3999,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0VTVm9kYVZxV2F0QVlRcGpESGxaX0twWG5HSWJVbXFxZFFiQ2xuQU1pVzJlWE5adl9YOGluMzFRVG5Lc0REeVdTa0FUZnVTWVUyQU9SbnNSN3AyTzAtMzFNQW4yNl9mdTlxTC1OWnVvajNDTmRPU29hcGF0SldIS1EzckcyOF9zYnZfcVFsdjdfUzVwck5kNGlvSW4wc1JvZHdldUNqUDZmMnNVUnk3bmpQb01heERXZ3c?oc=5",
       "section": "opportunities",
       "source": "Opportunity · MSME Africa",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmixefvx3lxte9rb3fitjrlzmdwx2fpsm9adw9gac1mnfa3snfpb3e2yjllbxrvov9js21zcgryturhdzhpa2gwnnbyugjyzgr1wdzma2ztd09",
-      "title": "Hiring: Sales Engineer w/ experience in Network Observability / Performance (Twin Cities F/T remote)",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Rb3FiTjRLZmdWX2FpSm9adW9GaC1mNFA3SnFpb3E2YjlLbXRvOV9JS21zcGRYTURHdzhpa2gwNnByUGJyZGR1WDZMa2Ztd09YYUNvRGZOYTJ3Q3Q3?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · YouTube",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmi1wfbvv95cuxqb2zgsgpucmexmnpla1lkqu5brutglwziumfpatvvtzvjujjqevf2vtnpcg52nfzrvuvtz3lruw5ux28yzhb0buj2cfnidwd",
-      "title": "LIHEAP Summer Subsidy applications opening soon; how to apply",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb2ZGSGpucmExMnpla1lKQU5BRUtGLWZiUmFpaTVVTzVJUjJQeVF2VTNPcG52NFZRVUVTZ3lRUW5UX28yZHB0bUJ2cFNidWdUYTFKM1ozV1g4ZGFVSXA5MXVVeVJBM1NGdFhjeHFLUEl5YzlkYzAtS1RLMXpmblhDNFR2ZnJCLU42T3RCdU5xWVlnZEYwTVlVLTV4MThnRVAtRUNadlFjV2h3VjhVN0EzbzdZaDlSNjRvWjBrQXBFMkxITC1jcGRweEJDV0FyUU9ueXpFWjZDSQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · WHAS11",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "github:TauricResearch/TradingAgents",
-      "title": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "hf:huggingface-co-papers-2610-31066",
-      "title": "Dual Exam: Controlled Evaluation of Multimodal Agents and World Models",
-      "url": "https://huggingface.co/papers/2610.31066",
-      "section": "ai",
-      "source": "HF Daily Papers",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "anthropic:www-anthropic-com-news-announcements",
-      "title": "Announcements",
-      "url": "https://www.anthropic.com/news/announcements",
-      "section": "ai",
-      "source": "Anthropic News",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "Hacker News:github-com-krushnavardhanreddy-paperpilot",
-      "title": "GitHub - KrushnaVardhanReddy/PaperPilot: Your local AI copilot for documents",
-      "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-26"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmiwkfvx3lxtfb6amrzbjzlrkdsuepyttdvcm80uflnuxffrhmyav9wvgvide1jnlcznlizatjtsu8tm0judzcxudnjczjmx0itttnwd0ljvdz",
-      "title": "The AI Bill is coming",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6amRzbjZLRkdsUEpYTTdVcm80UFlNUXFFRHMyaV9WVGVidE1JNlczNlIzaTJTSU8tM0JudzcxUDNJczJMX0ItTTNWd0ljVDZpNWJqWHcyVFJIdw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · Databricks",
       "sentAt": "2026-10-26"
     }
   ]
