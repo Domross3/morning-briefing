@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte1nsxf3a0fhtxa5yzfgttjjwnvtbjdjz0dyzezvovluejdovuxrzgmxsjcybl9uyvfzwgrvswy1av9qwg1kzzvzekxqwkzvtkd",
+      "title": "Celonis Hiring Applied AI Engineers in Mumbai and Delhi",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NSXF3a0FHTXA5YzFGTTJJWnVtbjdJZ0dyZEZvOVluejdOVUxrZGMxSjcybl9uYVFzWGRvSWY1aV9QWG1KZzVZekxqWkZVTkdVV0U4eFBVdGMzM0NqMUtrSHJrSEU5Y1VTZW5JclJLQ0pTemtYWVE?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Emergent",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "key": "opportunity:news-google-com-rss-articles-cbmibkfvx3lxte9dejjxanu1vms0d2vzyulvdmvrm1niuglzretxmnj1zghxc3rmm3n5nu1lv0zhtw1wmfa0rmr5tf9wtzhzxznrtk82uurpwwr",
+      "title": "Apply Now for the Claude Corps Fellowship 2027: How to Earn $85,000 While Building AI Solutions for Nonprofits",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DejJxanU1Vms0d2VzYUlvdmVRM1NIUGlZREtxMnJ1ZGhXc3RmM3N5NU1lV0ZhTW1wMFA0RmR5TF9wTzhzXzNRTk82UURpWWRRbDFpU2UtNHhTYjNEMGI4S2lUU1lkV0tVTzJma3NB?oc=5",
+      "section": "opportunities",
+      "source": "Opportunity · Global South Opportunities",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "key": "github:yushui2022/Moltskin-Browser",
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "key": "anthropic:www-anthropic-com-news-announcements",
+      "title": "Announcements",
+      "url": "https://www.anthropic.com/news/announcements",
+      "section": "ai",
+      "source": "Anthropic News",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "key": "Hacker News:media-ccc-de-v-40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-30"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmirgfbvv95cuxqn2hud3bhd0w2udrht1vjogfkn2d3dwfha0fzbhhon3nlwtvizvnmdwmxr2ryoflux0pubzlltmm3vs01qjytqzjud2rbdy1",
       "title": "Call for Contributions: GenAI and the Future of (International) Legal Scholarship",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2hud3BHd0w2UDRHT1VjOGFKN2d3dWFHa0FzbHhoN3NlWTVIZVNMdWMxR2RyOFluX0pubzlLTmM3VS01QjYtQzJUd2RBdy1ZTklUTkNTRG9LTGZoVS1kSDBSYkNvQ3BjblJFR0E5R2NnWHdrUXFQUTFkLWdJOHRzbnk5Y3RGVHBRMzZoYzF2TXExODV6OFdKZmQzYl9SYTFTaGZjTjlrTll0T3kwRlE?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "opportunities",
       "source": "Opportunity · Youth Incorporated Magazine",
       "sentAt": "2026-10-27"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiugfbvv95cuxptvfpahjjtm9quglxsmtidwjvzmrmwhvmmzntn1hgv3oyuev4umxwrxbnsenss0jxqvfcefdibvdin3a2bldtuw5teeprwjj",
-      "title": "Apple student scholarship winners won't get to WWDC in person this year. Instead, they'll win a jacket",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVFPaHJJTm9QUGlXSmtIdWJvZmRmWHVmMzNtN1hGV3oyUEV4UmxWRXBNSENsS0JXQVFCeFdibVdiN3A2bldtUW5teEprWjJIQXp3NDUwZFlBbzNkdlYxUE42Q0JZOWNRU29sQkZfWWw4NVlSdEYtZzkzY1gwV2VwbklnVmJRV19vRWp3cUlhWnFIb3VHXzAyYUVpbUVhMjY5TkFkam5ZYTkxaHpUcTF1akNMdTlOX3dQYmc?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · USA Today",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "github:nightly-labs/openbot",
-      "title": "nightly-labs/openbot",
-      "url": "https://github.com/nightly-labs/openbot",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-gpt-6-1-sol-coderabbit-code-security",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-building-scientific-understanding-with-academic-communities",
-      "title": "Working with academic communities to build scientific understanding",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmijafbvv95cuxpqmfoy3a4oxdqwwexaxznt0vgsmrfvwk4b05bshhozxnaqtflt1e3ul90zdd1vlfmnv9evwxyrulitjmtt0fyzhqzahb6b2d",
-      "title": "NJ Democrats eye data center, AI regulation if Congress changes hands",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQmFoY3A4OXdQWWExaXZNT0VGSmRfVWk4b05BSHhOZXNaQTFLT1E3Ul90ZDd1VlFmNV9EVWxYRUliTjMtT0FyZHQzaHB6b2duQTdoeFBySXJhYzRUZnFIQldpSzJFSE9GMlBacjh3SXBTcVZUb0lISVlfRGUwZ3F0RFdVSjh5bHRsLVBiNw?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · New Jersey Monitor",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmiugfbvv95cuxns0vtvm9kyvzxv2f0qvlrcgpesgxax0twwg5hswjvbxfxzffiq2xuqu1pvzjlwe5adl9yoglumzfrvg5lc0reevdta0fuznv",
-      "title": "Call For Applications: Bridge Leadership Bootcamp 2026 for Nigerian Students( Fully Funded)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0VTVm9kYVZxV2F0QVlRcGpESGxaX0twWG5HSWJVbXFxZFFiQ2xuQU1pVzJlWE5adl9YOGluMzFRVG5Lc0REeVdTa0FUZnVTWVUyQU9SbnNSN3AyTzAtMzFNQW4yNl9mdTlxTC1OWnVvajNDTmRPU29hcGF0SldIS1EzckcyOF9zYnZfcVFsdjdfUzVwck5kNGlvSW4wc1JvZHdldUNqUDZmMnNVUnk3bmpQb01heERXZ3c?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · MSME Africa",
-      "sentAt": "2026-10-26"
     }
   ]
 }
