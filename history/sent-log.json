@@ -2,6 +2,54 @@
   "version": 1,
   "sent": [
     {
+      "key": "hunter:job-boards-greenhouse-io-claudecorps-jobs-4402649009",
+      "title": "2027 Claude Corps",
+      "url": "https://job-boards.greenhouse.io/claudecorps/jobs/4402649009",
+      "section": "opportunities",
+      "source": "Opportunity · Anthropic (Claude Corps, with CodePath)",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "key": "github:hatchet-dev/hatchet",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-48994",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-45391",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "key": "Hacker News:news-ycombinator-com-item-id-51131916",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "key": "legislation:news-google-com-rss-articles-cbminafbvv95cuxqwv91uk5eyvn6t24wmxpevffzuu1huk1icjltmjdvbgfprkznythmrdq5wmznevzobdzmwc1btkv5nus5ckvvd0hqwmi4qmj",
+      "title": "Congress calls on top tech CEOs to testify on AI regulation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5",
+      "section": "legislation",
+      "source": "AI Policy · SiliconANGLE",
+      "sentAt": "2026-12-31"
+    },
+    {
       "key": "opportunity:news-google-com-rss-articles-cbmidkfvx3lxte1nsxf3a0fhtxa5yzfgttjjwnvtbjdjz0dyzezvovluejdovuxrzgmxsjcybl9uyvfzwgrvswy1av9qwg1kzzvzekxqwkzvtkd",
       "title": "Celonis Hiring Applied AI Engineers in Mumbai and Delhi",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NSXF3a0FHTXA5YzFGTTJJWnVtbjdJZ0dyZEZvOVluejdOVUxrZGMxSjcybl9uYVFzWGRvSWY1aV9QWG1KZzVZekxqWkZVTkdVV0U4eFBVdGMzM0NqMUtrSHJrSEU5Y1VTZW5JclJLQ0pTemtYWVE?oc=5",
@@ -3952,54 +4000,6 @@
       "section": "ai",
       "source": "OpenAI Research",
       "sentAt": "2026-10-28"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-retell-ai",
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "url": "https://openai.com/index/retell-ai",
-      "section": "ai",
-      "source": "OpenAI Research",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "Hacker News:www-anthropic-com-research-early-progress-drug-development",
-      "title": "Early progress on accelerating drug development with Claude",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "section": "tech",
-      "source": "Hacker News",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "legislation:news-google-com-rss-articles-cbmiigfbvv95cuxnafvfdnrbbzzzcfh6oxi1bgg4ee9rd3rgc3f1y0vcykzeutyyqnvxekjkafk2bc1pmzvpz2htufjmnexrtxm4anbmvkrwquo",
-      "title": "AI regulation push gains steam ahead of midterms",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFVFdnRBbzZzcFh6OXI1bGg4eE9rd3RGc3F1Y0VCYkZEUTYyQnVxekJkaFk2bC1PMzVPZ2htUFJmNExrTXM4anBMVkRwQUo2RVFwQkxIdkp2X01WTFpVRUZja3VrOE9YT3hOS1hfU0M2MndiTi0zWGFZSFBnby1XT0VsZFMxbHc5a0E?oc=5",
-      "section": "legislation",
-      "source": "AI Policy · CFO Dive",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmikwfbvv95cuxoefpfy05pdjhfrgl1t0cxr2zzd1p5uk1suhaway12vk84ckn5sxpiavnkbunpyzq5wdlqwxpnuhptd28wtfhtd3fru2fxodv",
-      "title": "Applications Open for Social Science Research Fellowship",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFpFY05pdjhFRGl1T0cxR2ZZd1p5Uk1sUHAway12Vk84ckN5SXpIaVNKbUNPYzQ5WDlqWXpnUHptd28wTFhtd3FrU2FxODV4azMwcnBhUjRpWUhGT3ZZTTRqT2NCRFFjN0szWE84M1BBRXlkRVFyaVNPSnVaX2kxUGVrdEVWX3k2a1JQd0ROSl82Nk0?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Cambodianess",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmifefvx3lxte5fyxnfskxsywdkznjht3dwrdlwb18zdda3emdgbvmwazrkluhxuwdlmtb4wmlydglht096reqxtxzhajjqzujknlvoqmt6mtn",
-      "title": "10 Companies Hiring Forward Deployed Engineers",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FYXNfSkxSYWdKZnJhT3dWRDlwb18zdDA3emdGbVMwazRkLUhXUWdLMTB4WmlYdGlhT096REQxTXZhajJqZUJKNlVOQmt6MTNkYW8tcDRGeXVBNlhMcXZ4SHN4Y05PNDNCOEZoaW9OQ0drQkpwS05RRi1iaGs?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Built In",
-      "sentAt": "2026-10-27"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmilafbvv95cuxqbva0venervmzb3pxotjutnfznhboskzfbwzzampkwnjqqwd2am92b1dwnxzbluxyt1zksu1iuwu0bgnawhlluwh4tvjcsvy",
-      "title": "IndiaAI Fellowship 2026: Can Students Get Paid to Build AI Projects?",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVA0VENERVMzb3pXOTJuTnFzNHBoSkZFbWZZampKWnJQQWd2am92b1dwNXZBLUxYT1ZKSU1IUWU0bGNaWHllUWh4TVJCSVYzS3hRR2dMcEFtMnpXQTZ3bHN6MHlISngtVEM3dzRLREw4TGViMWEweUc3YnFCWFBReDZ1a0FQdXRCdlAwcWIxZXFkakQ2?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Youth Incorporated Magazine",
-      "sentAt": "2026-10-27"
     }
   ]
 }
