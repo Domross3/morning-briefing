@@ -2,6 +2,46 @@
   "version": 1,
   "sent": [
     {
+      "key": "hunter:job-boards-greenhouse-io-anthropic-jobs-5446014008",
+      "title": "Associate Applied AI, Rotational Program",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "section": "opportunities",
+      "source": "Opportunity · Anthropic",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "key": "github:AlexsJones/llmfit",
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "section": "github",
+      "source": "GitHub Trending",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "key": "hf:huggingface-co-papers-2612-51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "section": "ai",
+      "source": "HF Daily Papers",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "key": "Hacker News:charemza-name-blog-posts-development-tips-subdomains-of-localhost",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "section": "tech",
+      "source": "Hacker News",
+      "sentAt": "2027-01-01"
+    },
+    {
       "key": "hunter:job-boards-greenhouse-io-claudecorps-jobs-4402649009",
       "title": "2027 Claude Corps",
       "url": "https://job-boards.greenhouse.io/claudecorps/jobs/4402649009",
@@ -3959,46 +3999,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVENWcy1ZaEhvUEU5UndVMDloeFVQQTZNSk5XSHV0em45d1RzUldoVXhTcTZXQXE0VG5kUC12MGZRaGdEVHB3YlFTNUhQTzlzV3Jqbk5SRDdhUm5mY1BPekhrWDdKUUltNnpSSkUzeVBaR1VJM2RDSnlwSnVqYkFwejJkQ2lidjVHcUxFcWFEaWZNNmp4RTJheG5pRm1NblRtUmZjNA?oc=5",
       "section": "opportunities",
       "source": "Opportunity · Opportunities For Africans",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmibefvx3lxtfbprnbmutgtukwzew0wyuncdfn6d1d3tvhfvthmntzeu3c1ze1pv0hjwevwn291nup1clnwalpkohbpz2przjl6ovjtt2g1sdh",
-      "title": "Fully Funded Pivotal AI Safety Research Fellowship 2027 in London: Earn Up to £18,000 and Work With Leading AI Experts",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpRnBmUTgtUkwzeW0wYUNCdFN6d1d3TVhFVThmNTZEU3c1ZE1pV0hjWEVWN291NUp1clNwalpKOHBpZ2prZjl6OVJtT2g1SDhRZUQyUHJtcFBDcEJrRmlGVGoyOURvSXNoS3dTUQ?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Global South Opportunities",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmijwfbvv95cuxnuw9pyvrmwxrhwnrit1jscwlxnupque1gnfrnzmzxetzkuhdcq18wtklroepjujzuu00za1riynjhngfzu2dgmjraszzxuu1",
-      "title": "Good to Go! Offers discounted tolls on two stretches of highway through low income program",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUW9pYVRMWXRhWnRIT1JscWlXNUpQUE1GNFRNZmZXeTZKUHdCQ18wTklROEpjUjZUU00za1RIYnJhNGFzU2dGMjRaSzZxUU1fZTdOZkNWMXpkS0ZqNTNfVnQ5cHpTZWhWc1RhalB1OERod19HVjBhdk9LUmtoTkVZd043RUJrN2Q3S2pZMktIZw?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Yahoo",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "opportunity:news-google-com-rss-articles-cbmivkfvx3lxte40yzy4elpuavy0zwtdbmhnal8wc2pewwj1qw5mbhnolxr3azdxnu0wlwhlourycwd5nwnlvgzizzr5aed2amozaxlbqk9pq3y",
-      "title": "Introducing Claude Corps",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YzY4elpuaVY0ZWtDbmhNal8wc2pEWWJ1QW5MbHNOLXR3azdxNU0wLWhLOURycWd5NWNlVGZiZzR5aEd2amozaXlBQk9pQ3Y2TjZvWDJn?oc=5",
-      "section": "opportunities",
-      "source": "Opportunity · Anthropic",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "github:obra/superpowers",
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "section": "github",
-      "source": "GitHub Trending",
-      "sentAt": "2026-10-28"
-    },
-    {
-      "key": "OpenAI Research:openai-com-index-legora-agentic-operating-system-for-legal-work",
-      "title": "Legora is building the agentic operating system for legal work",
-      "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-      "section": "ai",
-      "source": "OpenAI Research",
       "sentAt": "2026-10-28"
     }
   ]
